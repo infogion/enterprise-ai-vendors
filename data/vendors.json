@@ -1,0 +1,4061 @@
+[
+  {
+    "company_name": "360 Automation AI",
+    "country": "United States",
+    "industries": [
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.360automation.ai",
+    "infogion_profile_url": "https://infogion.com/companies/360-automation-ai/"
+  },
+  {
+    "company_name": "404 Software Crafters",
+    "country": "Argentina",
+    "industries": [
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://404crafters.com",
+    "infogion_profile_url": "https://infogion.com/companies/404-software-crafters/"
+  },
+  {
+    "company_name": "41 Labs",
+    "country": "Singapore",
+    "industries": [
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://41labs.ai",
+    "infogion_profile_url": "https://infogion.com/companies/41-labs/"
+  },
+  {
+    "company_name": "7Span",
+    "country": "India",
+    "industries": [
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://7span.com",
+    "infogion_profile_url": "https://infogion.com/companies/7span/"
+  },
+  {
+    "company_name": "8allocate",
+    "country": "Estonia",
+    "industries": [
+      "education",
+      "manufacturing",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI"
+    ],
+    "website_url": "https://8allocate.com",
+    "infogion_profile_url": "https://infogion.com/companies/8allocate/"
+  },
+  {
+    "company_name": "Accedia",
+    "country": "Bulgaria",
+    "industries": [
+      "financial-services",
+      "healthcare",
+      "manufacturing",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://accedia.com",
+    "infogion_profile_url": "https://infogion.com/companies/accedia/"
+  },
+  {
+    "company_name": "Achievion Solutions",
+    "country": "United States",
+    "industries": [
+      "energy-utilities",
+      "financial-services",
+      "healthcare",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://achievion.com",
+    "infogion_profile_url": "https://infogion.com/companies/achievion-solutions/"
+  },
+  {
+    "company_name": "AFI OPS Technologies",
+    "country": "Romania",
+    "industries": [
+      "healthcare",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.afiops.com",
+    "infogion_profile_url": "https://infogion.com/companies/afi-ops-technologies/"
+  },
+  {
+    "company_name": "Agix Technologies",
+    "country": "United States",
+    "industries": [
+      "education",
+      "financial-services",
+      "healthcare"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://agixtech.com",
+    "infogion_profile_url": "https://infogion.com/companies/agix-technologies/"
+  },
+  {
+    "company_name": "Ahex Technologies",
+    "country": "India",
+    "industries": [
+      "education",
+      "media-entertainment",
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://ahex.co",
+    "infogion_profile_url": "https://infogion.com/companies/ahex-technologies/"
+  },
+  {
+    "company_name": "AI Integrator",
+    "country": "India",
+    "industries": [
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://aiintegrator.in",
+    "infogion_profile_url": "https://infogion.com/companies/ai-integrator/"
+  },
+  {
+    "company_name": "aiMonkey",
+    "country": "United States",
+    "industries": [
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://aimonkey.io",
+    "infogion_profile_url": "https://infogion.com/companies/aimonkey/"
+  },
+  {
+    "company_name": "Aipxperts",
+    "country": "India",
+    "industries": [
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://aipxperts.com",
+    "infogion_profile_url": "https://infogion.com/companies/aipxperts/"
+  },
+  {
+    "company_name": "Airdev",
+    "country": "United States",
+    "industries": [
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.airdev.co",
+    "infogion_profile_url": "https://infogion.com/companies/airdev/"
+  },
+  {
+    "company_name": "Algomine",
+    "country": "Poland",
+    "industries": [
+      "financial-services",
+      "healthcare",
+      "manufacturing",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://algomine.ai",
+    "infogion_profile_url": "https://infogion.com/companies/algomine/"
+  },
+  {
+    "company_name": "Alltegrio",
+    "country": "United States",
+    "industries": [
+      "financial-services",
+      "logistics-supply-chain",
+      "real-estate-construction",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://alltegrio.com",
+    "infogion_profile_url": "https://infogion.com/companies/alltegrio/"
+  },
+  {
+    "company_name": "Ambit AI",
+    "country": "New Zealand",
+    "industries": [
+      "financial-services",
+      "healthcare",
+      "public-sector",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://ambit.ai",
+    "infogion_profile_url": "https://infogion.com/companies/ambit-ai/"
+  },
+  {
+    "company_name": "Antire",
+    "country": "Norway",
+    "industries": [
+      "energy-utilities",
+      "healthcare"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://antire.com",
+    "infogion_profile_url": "https://infogion.com/companies/antire/"
+  },
+  {
+    "company_name": "AnyforSoft",
+    "country": "United States",
+    "industries": [
+      "education",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://anyforsoft.com",
+    "infogion_profile_url": "https://infogion.com/companies/anyforsoft/"
+  },
+  {
+    "company_name": "Apex AI",
+    "country": "Australia",
+    "industries": [
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.meetapex.ai",
+    "infogion_profile_url": "https://infogion.com/companies/apex-ai/"
+  },
+  {
+    "company_name": "Apiko",
+    "country": "Ukraine",
+    "industries": [
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://apiko.com",
+    "infogion_profile_url": "https://infogion.com/companies/apiko/"
+  },
+  {
+    "company_name": "AppLeute",
+    "country": "Germany",
+    "industries": [
+      "logistics-supply-chain",
+      "manufacturing"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.appleute.de",
+    "infogion_profile_url": "https://infogion.com/companies/appleute/"
+  },
+  {
+    "company_name": "AppMakers USA",
+    "country": "United States",
+    "industries": [
+      "healthcare",
+      "logistics-supply-chain",
+      "media-entertainment",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://appmakersla.com",
+    "infogion_profile_url": "https://infogion.com/companies/appmakers-usa/"
+  },
+  {
+    "company_name": "Apzumi",
+    "country": "Poland",
+    "industries": [
+      "healthcare"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.apzumi.com",
+    "infogion_profile_url": "https://infogion.com/companies/apzumi/"
+  },
+  {
+    "company_name": "Ardas",
+    "country": "United States",
+    "industries": [
+      "media-entertainment",
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Machine Learning"
+    ],
+    "website_url": "https://ardas-it.com",
+    "infogion_profile_url": "https://infogion.com/companies/ardas/"
+  },
+  {
+    "company_name": "Aristek Systems",
+    "country": "Lithuania",
+    "industries": [
+      "education",
+      "healthcare",
+      "legal-professional-services",
+      "manufacturing"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://aristeksystems.com",
+    "infogion_profile_url": "https://infogion.com/companies/aristek-systems/"
+  },
+  {
+    "company_name": "Aviara Labs",
+    "country": "India",
+    "industries": [
+      "energy-utilities",
+      "financial-services",
+      "legal-professional-services",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://aviaralabs.com",
+    "infogion_profile_url": "https://infogion.com/companies/aviara-labs/"
+  },
+  {
+    "company_name": "Axented",
+    "country": "Mexico",
+    "industries": [
+      "healthcare",
+      "public-sector"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://axented.com",
+    "infogion_profile_url": "https://infogion.com/companies/axented/"
+  },
+  {
+    "company_name": "Azumo",
+    "country": "United States",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Manufacturing",
+      "Media & Entertainment"
+    ],
+    "capabilities": [
+      "Custom AI development"
+    ],
+    "website_url": "https://azumo.com/",
+    "infogion_profile_url": "https://infogion.com/companies/azumo-com-ac4cb45f2418/"
+  },
+  {
+    "company_name": "Blockstars Technology",
+    "country": "Australia",
+    "industries": [
+      "financial-services",
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "Custom AI development",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.blockstars.com.au",
+    "infogion_profile_url": "https://infogion.com/companies/blockstars-technology/"
+  },
+  {
+    "company_name": "BlueMetrics",
+    "country": "Brazil",
+    "industries": [
+      "financial-services",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://bluemetrics.ai",
+    "infogion_profile_url": "https://infogion.com/companies/bluemetrics/"
+  },
+  {
+    "company_name": "Boldare",
+    "country": "Poland",
+    "industries": [
+      "energy-utilities",
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI"
+    ],
+    "website_url": "https://www.boldare.com",
+    "infogion_profile_url": "https://infogion.com/companies/boldare/"
+  },
+  {
+    "company_name": "BotsCrew",
+    "country": "United States",
+    "industries": [
+      "education",
+      "manufacturing",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://botscrew.com",
+    "infogion_profile_url": "https://infogion.com/companies/botscrew/"
+  },
+  {
+    "company_name": "Buildable Custom Software",
+    "country": "United States",
+    "industries": [
+      "financial-services"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI"
+    ],
+    "website_url": "https://www.buildableworks.com",
+    "infogion_profile_url": "https://infogion.com/companies/buildable-custom-software/"
+  },
+  {
+    "company_name": "Buinsoft Technology S.R.O",
+    "country": "Czech Republic",
+    "industries": [
+      "media-entertainment",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.buinsoft.com",
+    "infogion_profile_url": "https://infogion.com/companies/buinsoft-technology-s-r-o/"
+  },
+  {
+    "company_name": "Calidad Technolab",
+    "country": "United States",
+    "industries": [
+      "manufacturing",
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://calidadtechnolab.com",
+    "infogion_profile_url": "https://infogion.com/companies/calidad-technolab/"
+  },
+  {
+    "company_name": "Campfire AI",
+    "country": "Belgium",
+    "industries": [
+      "financial-services",
+      "logistics-supply-chain",
+      "public-sector"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.thecampfire.ai",
+    "infogion_profile_url": "https://infogion.com/companies/campfire-ai/"
+  },
+  {
+    "company_name": "CAPLAN ARTIFICIAL",
+    "country": "Bosnia and Herzegovina",
+    "industries": [
+      "education",
+      "healthcare",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://caplan.ai",
+    "infogion_profile_url": "https://infogion.com/companies/caplan-artificial/"
+  },
+  {
+    "company_name": "Che IT Group",
+    "country": "Ukraine",
+    "industries": [
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.cheitgroup.com",
+    "infogion_profile_url": "https://infogion.com/companies/che-it-group/"
+  },
+  {
+    "company_name": "Cheesecake Labs",
+    "country": "United States",
+    "industries": [
+      "financial-services",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI"
+    ],
+    "website_url": "https://cheesecakelabs.com",
+    "infogion_profile_url": "https://infogion.com/companies/cheesecake-labs/"
+  },
+  {
+    "company_name": "Chrono Innovation",
+    "country": "Canada",
+    "industries": [
+      "education"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.chronoinnovation.com",
+    "infogion_profile_url": "https://infogion.com/companies/chrono-innovation/"
+  },
+  {
+    "company_name": "Citric Sheep",
+    "country": "New Zealand",
+    "industries": [
+      "energy-utilities",
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Data Engineering & Analytics",
+      "Generative AI"
+    ],
+    "website_url": "https://citricsheep.com",
+    "infogion_profile_url": "https://infogion.com/companies/citric-sheep/"
+  },
+  {
+    "company_name": "Clockwise Software",
+    "country": "United Kingdom",
+    "industries": [
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://clockwise.software",
+    "infogion_profile_url": "https://infogion.com/companies/clockwise-software/"
+  },
+  {
+    "company_name": "Cloudflight",
+    "country": "Germany",
+    "industries": [
+      "energy-utilities",
+      "manufacturing",
+      "public-sector"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.cloudflight.io",
+    "infogion_profile_url": "https://infogion.com/companies/cloudflight/"
+  },
+  {
+    "company_name": "Clustr",
+    "country": "United States",
+    "industries": [
+      "legal-professional-services",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI"
+    ],
+    "website_url": "https://getclustr.ai",
+    "infogion_profile_url": "https://infogion.com/companies/clustr/"
+  },
+  {
+    "company_name": "COAX Software",
+    "country": "Ukraine",
+    "industries": [
+      "logistics-supply-chain",
+      "media-entertainment",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://coaxsoft.com",
+    "infogion_profile_url": "https://infogion.com/companies/coax-software/"
+  },
+  {
+    "company_name": "CodeGeeks Solutions",
+    "country": "Ukraine",
+    "industries": [
+      "financial-services",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.codegeeks.solutions",
+    "infogion_profile_url": "https://infogion.com/companies/codegeeks-solutions/"
+  },
+  {
+    "company_name": "Codino",
+    "country": "Poland",
+    "industries": [
+      "financial-services",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://codino.pl",
+    "infogion_profile_url": "https://infogion.com/companies/codino/"
+  },
+  {
+    "company_name": "CopilotHQ",
+    "country": "Australia",
+    "industries": [
+      "legal-professional-services",
+      "public-sector",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.copilothq.co",
+    "infogion_profile_url": "https://infogion.com/companies/copilothq/"
+  },
+  {
+    "company_name": "Croissant & Baguette",
+    "country": "Australia",
+    "industries": [
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://croissantbaguette.com.au",
+    "infogion_profile_url": "https://infogion.com/companies/croissant-baguette/"
+  },
+  {
+    "company_name": "DAIN Studios",
+    "country": "Finland",
+    "industries": [
+      "logistics-supply-chain",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Data Engineering & Analytics",
+      "Machine Learning"
+    ],
+    "website_url": "https://dainstudios.com",
+    "infogion_profile_url": "https://infogion.com/companies/dain-studios/"
+  },
+  {
+    "company_name": "DareData",
+    "country": "Portugal",
+    "industries": [
+      "financial-services",
+      "manufacturing",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.daredata.ai",
+    "infogion_profile_url": "https://infogion.com/companies/daredata/"
+  },
+  {
+    "company_name": "Data Monsters",
+    "country": "United States",
+    "industries": [
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.datamonsters.com",
+    "infogion_profile_url": "https://infogion.com/companies/data-monsters/"
+  },
+  {
+    "company_name": "datarockets",
+    "country": "Canada",
+    "industries": [
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://datarockets.com",
+    "infogion_profile_url": "https://infogion.com/companies/datarockets/"
+  },
+  {
+    "company_name": "Datsugi",
+    "country": "Italy",
+    "industries": [
+      "manufacturing",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI"
+    ],
+    "website_url": "https://datsugi.com",
+    "infogion_profile_url": "https://infogion.com/companies/datsugi/"
+  },
+  {
+    "company_name": "DayNova",
+    "country": "United States",
+    "industries": [
+      "healthcare",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI"
+    ],
+    "website_url": "https://daynova.ai",
+    "infogion_profile_url": "https://infogion.com/companies/daynova/"
+  },
+  {
+    "company_name": "DBB Software",
+    "country": "Poland",
+    "industries": [
+      "financial-services",
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://dbbsoftware.com",
+    "infogion_profile_url": "https://infogion.com/companies/dbb-software/"
+  },
+  {
+    "company_name": "Debut Infotech",
+    "country": "Canada",
+    "industries": [
+      "healthcare",
+      "legal-professional-services",
+      "logistics-supply-chain",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.debutinfotech.com",
+    "infogion_profile_url": "https://infogion.com/companies/debut-infotech/"
+  },
+  {
+    "company_name": "Denologix",
+    "country": "Canada",
+    "industries": [
+      "financial-services",
+      "public-sector"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://denologix.com",
+    "infogion_profile_url": "https://infogion.com/companies/denologix/"
+  },
+  {
+    "company_name": "Deviniti",
+    "country": "Poland",
+    "industries": [
+      "financial-services",
+      "media-entertainment",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://deviniti.com",
+    "infogion_profile_url": "https://infogion.com/companies/deviniti/"
+  },
+  {
+    "company_name": "Devstark",
+    "country": "Netherlands",
+    "industries": [
+      "financial-services",
+      "legal-professional-services"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.devstark.com",
+    "infogion_profile_url": "https://infogion.com/companies/devstark/"
+  },
+  {
+    "company_name": "DianApps",
+    "country": "India",
+    "industries": [
+      "financial-services",
+      "real-estate-construction",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://dianapps.com",
+    "infogion_profile_url": "https://infogion.com/companies/dianapps/"
+  },
+  {
+    "company_name": "Die AI Berater",
+    "country": "Germany",
+    "industries": [
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://dieaiberater.de",
+    "infogion_profile_url": "https://infogion.com/companies/die-ai-berater/"
+  },
+  {
+    "company_name": "Divtechnosoft",
+    "country": "India",
+    "industries": [
+      "healthcare",
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.divtechnosoft.com",
+    "infogion_profile_url": "https://infogion.com/companies/divtechnosoft/"
+  },
+  {
+    "company_name": "DOOR3",
+    "country": "United States",
+    "industries": [
+      "legal-professional-services",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Data Engineering & Analytics",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.door3.com",
+    "infogion_profile_url": "https://infogion.com/companies/door3/"
+  },
+  {
+    "company_name": "DS Stream",
+    "country": "Poland",
+    "industries": [
+      "healthcare",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.dsstream.com",
+    "infogion_profile_url": "https://infogion.com/companies/ds-stream/"
+  },
+  {
+    "company_name": "Dualboot Partners",
+    "country": "United States",
+    "industries": [
+      "healthcare",
+      "logistics-supply-chain",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI"
+    ],
+    "website_url": "https://www.dualbootpartners.com",
+    "infogion_profile_url": "https://infogion.com/companies/dualboot-partners/"
+  },
+  {
+    "company_name": "Edvantis",
+    "country": "Poland",
+    "industries": [
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Data Engineering & Analytics",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.edvantis.com",
+    "infogion_profile_url": "https://infogion.com/companies/edvantis/"
+  },
+  {
+    "company_name": "Elevate Code",
+    "country": "United States",
+    "industries": [
+      "financial-services",
+      "healthcare"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://elevatecode.io",
+    "infogion_profile_url": "https://infogion.com/companies/elevate-code/"
+  },
+  {
+    "company_name": "Empat",
+    "country": "United States",
+    "industries": [
+      "financial-services",
+      "healthcare",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://empat.tech",
+    "infogion_profile_url": "https://infogion.com/companies/empat/"
+  },
+  {
+    "company_name": "ENQCODE TECHNOLOGIES LLP",
+    "country": "India",
+    "industries": [
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://enqcode.com",
+    "infogion_profile_url": "https://infogion.com/companies/enqcode-technologies-llp/"
+  },
+  {
+    "company_name": "eSparkBiz",
+    "country": "India",
+    "industries": [
+      "financial-services",
+      "healthcare",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.esparkinfo.com",
+    "infogion_profile_url": "https://infogion.com/companies/esparkbiz/"
+  },
+  {
+    "company_name": "Euristiq",
+    "country": "Canada",
+    "industries": [
+      "education",
+      "financial-services",
+      "healthcare"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://euristiq.com",
+    "infogion_profile_url": "https://infogion.com/companies/euristiq/"
+  },
+  {
+    "company_name": "Evolvv AI",
+    "country": "United States",
+    "industries": [
+      "healthcare",
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.evolvvai.com",
+    "infogion_profile_url": "https://infogion.com/companies/evolvv-ai/"
+  },
+  {
+    "company_name": "Facet Interactive",
+    "country": "United States",
+    "industries": [
+      "healthcare",
+      "manufacturing",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Data Engineering & Analytics",
+      "Generative AI"
+    ],
+    "website_url": "https://facetinteractive.com",
+    "infogion_profile_url": "https://infogion.com/companies/facet-interactive/"
+  },
+  {
+    "company_name": "Fifty One Degrees",
+    "country": "United Kingdom",
+    "industries": [
+      "energy-utilities",
+      "financial-services",
+      "manufacturing"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.51d.co",
+    "infogion_profile_url": "https://infogion.com/companies/fifty-one-degrees/"
+  },
+  {
+    "company_name": "Fliweel.tech",
+    "country": "United Kingdom",
+    "industries": [
+      "healthcare",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI"
+    ],
+    "website_url": "https://fliweel.tech",
+    "infogion_profile_url": "https://infogion.com/companies/fliweel-tech/"
+  },
+  {
+    "company_name": "Foundrex",
+    "country": "United States",
+    "industries": [
+      "media-entertainment",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.foundrexlabs.com",
+    "infogion_profile_url": "https://infogion.com/companies/foundrex/"
+  },
+  {
+    "company_name": "Fraktio",
+    "country": "Finland",
+    "industries": [
+      "financial-services"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development"
+    ],
+    "website_url": "https://www.fraktio.fi",
+    "infogion_profile_url": "https://infogion.com/companies/fraktio/"
+  },
+  {
+    "company_name": "Frogect",
+    "country": "Germany",
+    "industries": [
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI"
+    ],
+    "website_url": "https://www.frogect.com",
+    "infogion_profile_url": "https://infogion.com/companies/frogect/"
+  },
+  {
+    "company_name": "Fulcrum",
+    "country": "Poland",
+    "industries": [
+      "media-entertainment",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI"
+    ],
+    "website_url": "https://fulcrum.rocks",
+    "infogion_profile_url": "https://infogion.com/companies/fulcrum/"
+  },
+  {
+    "company_name": "FULLeSTOP",
+    "country": "India",
+    "industries": [
+      "education",
+      "financial-services"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.fullestop.com",
+    "infogion_profile_url": "https://infogion.com/companies/fullestop/"
+  },
+  {
+    "company_name": "gamgi.ai",
+    "country": "United States",
+    "industries": [
+      "education",
+      "healthcare",
+      "legal-professional-services",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://gamgi.ai",
+    "infogion_profile_url": "https://infogion.com/companies/gamgi-ai/"
+  },
+  {
+    "company_name": "GeekyAnts",
+    "country": "India",
+    "industries": [
+      "financial-services",
+      "healthcare",
+      "legal-professional-services",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://geekyants.com",
+    "infogion_profile_url": "https://infogion.com/companies/geekyants/"
+  },
+  {
+    "company_name": "Glluz Tech AI",
+    "country": "United Kingdom",
+    "industries": [
+      "manufacturing",
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://glluztech.com",
+    "infogion_profile_url": "https://infogion.com/companies/glluz-tech-ai/"
+  },
+  {
+    "company_name": "GLOBALDEV",
+    "country": "Poland",
+    "industries": [
+      "financial-services",
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://globaldev.tech",
+    "infogion_profile_url": "https://infogion.com/companies/globaldev/"
+  },
+  {
+    "company_name": "Glorium Technologies",
+    "country": "United States",
+    "industries": [
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Machine Learning"
+    ],
+    "website_url": "https://gloriumtech.com",
+    "infogion_profile_url": "https://infogion.com/companies/glorium-technologies/"
+  },
+  {
+    "company_name": "Gravit-e Technologies",
+    "country": "Canada",
+    "industries": [
+      "education",
+      "financial-services",
+      "healthcare"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://gravit-e.ca",
+    "infogion_profile_url": "https://infogion.com/companies/gravit-e-technologies/"
+  },
+  {
+    "company_name": "HangingPanda PVT LTD",
+    "country": "United States",
+    "industries": [
+      "healthcare",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development"
+    ],
+    "website_url": "https://hangingpanda.com",
+    "infogion_profile_url": "https://infogion.com/companies/hangingpanda-pvt-ltd/"
+  },
+  {
+    "company_name": "HatchWorks AI",
+    "country": "United States",
+    "industries": [],
+    "capabilities": [
+      "Custom AI development"
+    ],
+    "website_url": "https://hatchworks.com/",
+    "infogion_profile_url": "https://infogion.com/companies/hatchworks-com-9371aad621c7/"
+  },
+  {
+    "company_name": "Heed AI Solutions",
+    "country": "United States",
+    "industries": [
+      "legal-professional-services",
+      "public-sector"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI"
+    ],
+    "website_url": "https://heedaisolutions.com",
+    "infogion_profile_url": "https://infogion.com/companies/heed-ai-solutions/"
+  },
+  {
+    "company_name": "Hiflylabs",
+    "country": "Hungary",
+    "industries": [
+      "healthcare",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://hiflylabs.com",
+    "infogion_profile_url": "https://infogion.com/companies/hiflylabs/"
+  },
+  {
+    "company_name": "Idea Box",
+    "country": "Australia",
+    "industries": [
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://ideabox.com.au",
+    "infogion_profile_url": "https://infogion.com/companies/idea-box/"
+  },
+  {
+    "company_name": "Idea Usher",
+    "country": "India",
+    "industries": [
+      "financial-services",
+      "healthcare",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://ideausher.com",
+    "infogion_profile_url": "https://infogion.com/companies/idea-usher/"
+  },
+  {
+    "company_name": "imaga",
+    "country": "United Arab Emirates",
+    "industries": [
+      "healthcare",
+      "manufacturing",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://imaga.ai",
+    "infogion_profile_url": "https://infogion.com/companies/imaga/"
+  },
+  {
+    "company_name": "Imaginary Cloud",
+    "country": "United Kingdom",
+    "industries": [
+      "energy-utilities"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.imaginarycloud.com",
+    "infogion_profile_url": "https://infogion.com/companies/imaginary-cloud/"
+  },
+  {
+    "company_name": "Impressit",
+    "country": "United Kingdom",
+    "industries": [
+      "education"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI"
+    ],
+    "website_url": "https://impressit.io",
+    "infogion_profile_url": "https://infogion.com/companies/impressit/"
+  },
+  {
+    "company_name": "Incode Group",
+    "country": "Poland",
+    "industries": [
+      "education",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.incode-group.com",
+    "infogion_profile_url": "https://infogion.com/companies/incode-group/"
+  },
+  {
+    "company_name": "Indexnine Technologies",
+    "country": "India",
+    "industries": [
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://indexnine.com",
+    "infogion_profile_url": "https://infogion.com/companies/indexnine-technologies/"
+  },
+  {
+    "company_name": "Infinitetechai",
+    "country": "India",
+    "industries": [
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://infinitetechai.com",
+    "infogion_profile_url": "https://infogion.com/companies/infinitetechai/"
+  },
+  {
+    "company_name": "Infinity Technologies",
+    "country": "United Kingdom",
+    "industries": [
+      "energy-utilities",
+      "healthcare",
+      "logistics-supply-chain",
+      "manufacturing"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.infinitytechnologies.pro",
+    "infogion_profile_url": "https://infogion.com/companies/infinity-technologies/"
+  },
+  {
+    "company_name": "Inheritx Solutions",
+    "country": "India",
+    "industries": [
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.inheritx.com",
+    "infogion_profile_url": "https://infogion.com/companies/inheritx-solutions/"
+  },
+  {
+    "company_name": "Intellectsoft",
+    "country": "United States",
+    "industries": [
+      "healthcare",
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.intellectsoft.net",
+    "infogion_profile_url": "https://infogion.com/companies/intellectsoft/"
+  },
+  {
+    "company_name": "Intellectyx",
+    "country": "United States",
+    "industries": [
+      "financial-services",
+      "manufacturing",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI"
+    ],
+    "website_url": "https://www.intellectyx.com",
+    "infogion_profile_url": "https://infogion.com/companies/intellectyx/"
+  },
+  {
+    "company_name": "Intelliarts",
+    "country": "Ukraine",
+    "industries": [
+      "financial-services",
+      "logistics-supply-chain",
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://intelliarts.com",
+    "infogion_profile_url": "https://infogion.com/companies/intelliarts/"
+  },
+  {
+    "company_name": "Interactivated Solutions",
+    "country": "Netherlands",
+    "industries": [
+      "manufacturing",
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.interactivated.me",
+    "infogion_profile_url": "https://infogion.com/companies/interactivated-solutions/"
+  },
+  {
+    "company_name": "iTechnolabs",
+    "country": "Canada",
+    "industries": [
+      "education",
+      "healthcare",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://itechnolabs.ca",
+    "infogion_profile_url": "https://infogion.com/companies/itechnolabs/"
+  },
+  {
+    "company_name": "JPLoft",
+    "country": "United States",
+    "industries": [
+      "healthcare",
+      "logistics-supply-chain"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.jploft.com",
+    "infogion_profile_url": "https://infogion.com/companies/jploft/"
+  },
+  {
+    "company_name": "Jurysoft Global Pvt Ltd",
+    "country": "India",
+    "industries": [
+      "healthcare",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development"
+    ],
+    "website_url": "https://jurysoft.com",
+    "infogion_profile_url": "https://infogion.com/companies/jurysoft-global-pvt-ltd/"
+  },
+  {
+    "company_name": "KAOPIZ",
+    "country": "Vietnam",
+    "industries": [
+      "education",
+      "financial-services",
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://kaopiz.com/en/",
+    "infogion_profile_url": "https://infogion.com/companies/kaopiz/"
+  },
+  {
+    "company_name": "Kaxo Technologies",
+    "country": "Canada",
+    "industries": [
+      "logistics-supply-chain",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development"
+    ],
+    "website_url": "https://kaxo.io",
+    "infogion_profile_url": "https://infogion.com/companies/kaxo-technologies/"
+  },
+  {
+    "company_name": "Kemeny Studio",
+    "country": "Mexico",
+    "industries": [
+      "financial-services",
+      "manufacturing",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://kemenystudio.com",
+    "infogion_profile_url": "https://infogion.com/companies/kemeny-studio/"
+  },
+  {
+    "company_name": "Keymakr Data Labeling",
+    "country": "United States",
+    "industries": [
+      "manufacturing",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Data Engineering & Analytics",
+      "Generative AI"
+    ],
+    "website_url": "https://keymakr.com",
+    "infogion_profile_url": "https://infogion.com/companies/keymakr-data-labeling/"
+  },
+  {
+    "company_name": "KITRUM",
+    "country": "United States",
+    "industries": [
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://kitrum.com",
+    "infogion_profile_url": "https://infogion.com/companies/kitrum/"
+  },
+  {
+    "company_name": "KoderTal",
+    "country": "United States",
+    "industries": [
+      "education",
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://kodertal.com",
+    "infogion_profile_url": "https://infogion.com/companies/kodertal/"
+  },
+  {
+    "company_name": "Konstant Infosolutions",
+    "country": "India",
+    "industries": [
+      "financial-services",
+      "healthcare"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.konstantinfo.com",
+    "infogion_profile_url": "https://infogion.com/companies/konstant-infosolutions/"
+  },
+  {
+    "company_name": "Krazimo",
+    "country": "United States",
+    "industries": [
+      "education",
+      "financial-services",
+      "healthcare",
+      "legal-professional-services"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://krazimo.com",
+    "infogion_profile_url": "https://infogion.com/companies/krazimo/"
+  },
+  {
+    "company_name": "KRUTSCH",
+    "country": "United States",
+    "industries": [
+      "manufacturing",
+      "public-sector"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.krutsch.design",
+    "infogion_profile_url": "https://infogion.com/companies/krutsch/"
+  },
+  {
+    "company_name": "Kuhnic",
+    "country": "United Kingdom",
+    "industries": [
+      "legal-professional-services",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://kuhnic.ai",
+    "infogion_profile_url": "https://infogion.com/companies/kuhnic/"
+  },
+  {
+    "company_name": "Langate Software",
+    "country": "United States",
+    "industries": [
+      "financial-services",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://langate.com",
+    "infogion_profile_url": "https://infogion.com/companies/langate-software/"
+  },
+  {
+    "company_name": "LaunchPad Lab",
+    "country": "United States",
+    "industries": [
+      "healthcare",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI"
+    ],
+    "website_url": "https://launchpadlab.com",
+    "infogion_profile_url": "https://infogion.com/companies/launchpad-lab/"
+  },
+  {
+    "company_name": "Leanware",
+    "country": "Colombia",
+    "industries": [
+      "education",
+      "healthcare",
+      "logistics-supply-chain"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.leanware.co",
+    "infogion_profile_url": "https://infogion.com/companies/leanware/"
+  },
+  {
+    "company_name": "Leftshift One",
+    "country": "Austria",
+    "industries": [
+      "energy-utilities",
+      "manufacturing"
+    ],
+    "capabilities": [
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://leftshiftone.com",
+    "infogion_profile_url": "https://infogion.com/companies/leftshift-one/"
+  },
+  {
+    "company_name": "Leobit",
+    "country": "Ukraine",
+    "industries": [
+      "education",
+      "healthcare",
+      "manufacturing",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://leobit.com",
+    "infogion_profile_url": "https://infogion.com/companies/leobit/"
+  },
+  {
+    "company_name": "Lexis Solutions",
+    "country": "Bulgaria",
+    "industries": [
+      "financial-services",
+      "legal-professional-services",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://lexis.solutions",
+    "infogion_profile_url": "https://infogion.com/companies/lexis-solutions/"
+  },
+  {
+    "company_name": "Lionwood.software",
+    "country": "Ukraine",
+    "industries": [
+      "energy-utilities",
+      "logistics-supply-chain",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI"
+    ],
+    "website_url": "https://lionwood.software",
+    "infogion_profile_url": "https://infogion.com/companies/lionwood-software/"
+  },
+  {
+    "company_name": "LOLML GmbH",
+    "country": "Germany",
+    "industries": [
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://lolml.com",
+    "infogion_profile_url": "https://infogion.com/companies/lolml-gmbh/"
+  },
+  {
+    "company_name": "Lucid Reality Labs",
+    "country": "United States",
+    "industries": [
+      "healthcare",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://lucidrealitylabs.com",
+    "infogion_profile_url": "https://infogion.com/companies/lucid-reality-labs/"
+  },
+  {
+    "company_name": "LyraTech AI",
+    "country": "Poland",
+    "industries": [
+      "healthcare",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.lyratech.ai",
+    "infogion_profile_url": "https://infogion.com/companies/lyratech-ai/"
+  },
+  {
+    "company_name": "Makeintellix AI",
+    "country": "Australia",
+    "industries": [
+      "healthcare",
+      "legal-professional-services",
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://makeintellixai.com",
+    "infogion_profile_url": "https://infogion.com/companies/makeintellix-ai/"
+  },
+  {
+    "company_name": "Markovate",
+    "country": "Canada",
+    "industries": [
+      "Energy & Utilities",
+      "Manufacturing",
+      "Real Estate & Construction"
+    ],
+    "capabilities": [
+      "Custom AI development"
+    ],
+    "website_url": "https://markovate.com/",
+    "infogion_profile_url": "https://infogion.com/companies/markovate-com-4e47e2ea9ac0/"
+  },
+  {
+    "company_name": "Marvik",
+    "country": "Uruguay",
+    "industries": [
+      "financial-services",
+      "healthcare",
+      "logistics-supply-chain",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.marvik.ai",
+    "infogion_profile_url": "https://infogion.com/companies/marvik/"
+  },
+  {
+    "company_name": "Merixstudio",
+    "country": "Poland",
+    "industries": [
+      "education",
+      "energy-utilities"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.merixstudio.com",
+    "infogion_profile_url": "https://infogion.com/companies/merixstudio/"
+  },
+  {
+    "company_name": "Mind Studios",
+    "country": "Ukraine",
+    "industries": [
+      "education",
+      "logistics-supply-chain",
+      "manufacturing",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "Computer Vision",
+      "Custom AI development",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://themindstudios.com",
+    "infogion_profile_url": "https://infogion.com/companies/mind-studios/"
+  },
+  {
+    "company_name": "Mindtech Apps",
+    "country": "Hungary",
+    "industries": [
+      "public-sector",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://mindtechapps.com",
+    "infogion_profile_url": "https://infogion.com/companies/mindtech-apps/"
+  },
+  {
+    "company_name": "MindTitan",
+    "country": "Estonia",
+    "industries": [
+      "financial-services",
+      "healthcare",
+      "public-sector",
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://mindtitan.com",
+    "infogion_profile_url": "https://infogion.com/companies/mindtitan/"
+  },
+  {
+    "company_name": "Mobcoder",
+    "country": "United States",
+    "industries": [
+      "legal-professional-services",
+      "media-entertainment",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://mobcoder.com",
+    "infogion_profile_url": "https://infogion.com/companies/mobcoder/"
+  },
+  {
+    "company_name": "mobitouch",
+    "country": "Poland",
+    "industries": [
+      "education",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://mobitouch.net",
+    "infogion_profile_url": "https://infogion.com/companies/mobitouch/"
+  },
+  {
+    "company_name": "Muttdata",
+    "country": "Argentina",
+    "industries": [
+      "financial-services",
+      "logistics-supply-chain",
+      "media-entertainment",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.muttdata.ai",
+    "infogion_profile_url": "https://infogion.com/companies/muttdata/"
+  },
+  {
+    "company_name": "Neo Vision",
+    "country": "Romania",
+    "industries": [
+      "healthcare",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://neovision.dev",
+    "infogion_profile_url": "https://infogion.com/companies/neo-vision/"
+  },
+  {
+    "company_name": "Neocoast",
+    "country": "Uruguay",
+    "industries": [
+      "education"
+    ],
+    "capabilities": [
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.neocoast.com",
+    "infogion_profile_url": "https://infogion.com/companies/neocoast/"
+  },
+  {
+    "company_name": "Neoteric",
+    "country": "Poland",
+    "industries": [
+      "education",
+      "financial-services",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://neoteric.eu",
+    "infogion_profile_url": "https://infogion.com/companies/neoteric/"
+  },
+  {
+    "company_name": "NineTwoThree AI Studio",
+    "country": "United States",
+    "industries": [
+      "legal-professional-services",
+      "logistics-supply-chain",
+      "manufacturing",
+      "media-entertainment",
+      "real-estate-construction",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.ninetwothree.co",
+    "infogion_profile_url": "https://infogion.com/companies/ninetwothree-ai-studio/"
+  },
+  {
+    "company_name": "Noctuai",
+    "country": "Poland",
+    "industries": [
+      "healthcare",
+      "manufacturing",
+      "technology-software"
+    ],
+    "capabilities": [
+      "Computer Vision",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://noctuai.com",
+    "infogion_profile_url": "https://infogion.com/companies/noctuai/"
+  },
+  {
+    "company_name": "Norrin",
+    "country": "Finland",
+    "industries": [
+      "manufacturing",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Data Engineering & Analytics"
+    ],
+    "website_url": "https://norrin.com",
+    "infogion_profile_url": "https://infogion.com/companies/norrin/"
+  },
+  {
+    "company_name": "Northlight AI",
+    "country": "Canada",
+    "industries": [
+      "education",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI"
+    ],
+    "website_url": "https://wearenorthlightai.com",
+    "infogion_profile_url": "https://infogion.com/companies/northlight-ai/"
+  },
+  {
+    "company_name": "Notch Software Solutions",
+    "country": "Croatia",
+    "industries": [
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://wearenotch.com",
+    "infogion_profile_url": "https://infogion.com/companies/notch-software-solutions/"
+  },
+  {
+    "company_name": "Novicore",
+    "country": "Estonia",
+    "industries": [
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Data Engineering & Analytics",
+      "Generative AI"
+    ],
+    "website_url": "https://novicore.net",
+    "infogion_profile_url": "https://infogion.com/companies/novicore/"
+  },
+  {
+    "company_name": "Odyssey1 AI",
+    "country": "United States",
+    "industries": [
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI"
+    ],
+    "website_url": "https://www.odyssey1.ai",
+    "infogion_profile_url": "https://infogion.com/companies/odyssey1-ai/"
+  },
+  {
+    "company_name": "Offshorly",
+    "country": "United Kingdom",
+    "industries": [
+      "financial-services",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://offshorly.com",
+    "infogion_profile_url": "https://infogion.com/companies/offshorly/"
+  },
+  {
+    "company_name": "Old.St Labs",
+    "country": "United Kingdom",
+    "industries": [
+      "education",
+      "healthcare",
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.old.st",
+    "infogion_profile_url": "https://infogion.com/companies/old-st-labs/"
+  },
+  {
+    "company_name": "Omnicode AI",
+    "country": "United Arab Emirates",
+    "industries": [
+      "legal-professional-services",
+      "logistics-supply-chain",
+      "manufacturing"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://omnicode.ai",
+    "infogion_profile_url": "https://infogion.com/companies/omnicode-ai/"
+  },
+  {
+    "company_name": "Onix-Systems",
+    "country": "Ukraine",
+    "industries": [
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://onix-systems.com",
+    "infogion_profile_url": "https://infogion.com/companies/onix-systems/"
+  },
+  {
+    "company_name": "Orases",
+    "country": "United States",
+    "industries": [
+      "financial-services",
+      "healthcare",
+      "manufacturing"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI"
+    ],
+    "website_url": "https://www.orases.com",
+    "infogion_profile_url": "https://infogion.com/companies/orases/"
+  },
+  {
+    "company_name": "ORVX AI",
+    "country": "Australia",
+    "industries": [
+      "real-estate-construction",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://orvxai.com",
+    "infogion_profile_url": "https://infogion.com/companies/orvx-ai/"
+  },
+  {
+    "company_name": "OTAKOYI",
+    "country": "Ukraine",
+    "industries": [
+      "education",
+      "healthcare",
+      "logistics-supply-chain",
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://otakoyi.software",
+    "infogion_profile_url": "https://infogion.com/companies/otakoyi/"
+  },
+  {
+    "company_name": "Pace Wisdom Solutions",
+    "country": "India",
+    "industries": [
+      "healthcare",
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.pacewisdom.com",
+    "infogion_profile_url": "https://infogion.com/companies/pace-wisdom-solutions/"
+  },
+  {
+    "company_name": "Plavno",
+    "country": "United States",
+    "industries": [
+      "healthcare",
+      "legal-professional-services",
+      "media-entertainment",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://plavno.io",
+    "infogion_profile_url": "https://infogion.com/companies/plavno/"
+  },
+  {
+    "company_name": "PowerGate Software",
+    "country": "Vietnam",
+    "industries": [
+      "real-estate-construction",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://powergatesoftware.com",
+    "infogion_profile_url": "https://infogion.com/companies/powergate-software/"
+  },
+  {
+    "company_name": "Pragnakalp Techlabs",
+    "country": "India",
+    "industries": [
+      "Healthcare",
+      "Manufacturing",
+      "Public Sector"
+    ],
+    "capabilities": [
+      "AI agents"
+    ],
+    "website_url": "https://www.pragnakalp.com/",
+    "infogion_profile_url": "https://infogion.com/companies/pragnakalp-com-226706b8b872/"
+  },
+  {
+    "company_name": "Pravaah Consulting",
+    "country": "United States",
+    "industries": [
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI"
+    ],
+    "website_url": "https://www.pravaahconsulting.com",
+    "infogion_profile_url": "https://infogion.com/companies/pravaah-consulting/"
+  },
+  {
+    "company_name": "Prescott Data",
+    "country": "Kenya",
+    "industries": [
+      "financial-services",
+      "healthcare",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Machine Learning"
+    ],
+    "website_url": "https://prescottdata.io",
+    "infogion_profile_url": "https://infogion.com/companies/prescott-data/"
+  },
+  {
+    "company_name": "Preste",
+    "country": "France",
+    "industries": [
+      "education",
+      "energy-utilities",
+      "healthcare",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.preste.ai",
+    "infogion_profile_url": "https://infogion.com/companies/preste/"
+  },
+  {
+    "company_name": "Processifier",
+    "country": "Poland",
+    "industries": [
+      "financial-services"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.processifier.com",
+    "infogion_profile_url": "https://infogion.com/companies/processifier/"
+  },
+  {
+    "company_name": "Profinit",
+    "country": "Czech Republic",
+    "industries": [
+      "financial-services"
+    ],
+    "capabilities": [
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://profinit.eu",
+    "infogion_profile_url": "https://infogion.com/companies/profinit/"
+  },
+  {
+    "company_name": "Pynest",
+    "country": "Estonia",
+    "industries": [
+      "legal-professional-services",
+      "media-entertainment",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://pynest.io",
+    "infogion_profile_url": "https://infogion.com/companies/pynest/"
+  },
+  {
+    "company_name": "qBotica Inc.",
+    "country": "United States",
+    "industries": [
+      "financial-services",
+      "logistics-supply-chain"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://qbotica.com",
+    "infogion_profile_url": "https://infogion.com/companies/qbotica-inc/"
+  },
+  {
+    "company_name": "Qubika",
+    "country": "United States",
+    "industries": [
+      "education",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://qubika.com",
+    "infogion_profile_url": "https://infogion.com/companies/qubika/"
+  },
+  {
+    "company_name": "Quytech",
+    "country": "India",
+    "industries": [
+      "education",
+      "energy-utilities",
+      "logistics-supply-chain"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.quytech.com",
+    "infogion_profile_url": "https://infogion.com/companies/quytech/"
+  },
+  {
+    "company_name": "RapidLabs",
+    "country": "United States",
+    "industries": [
+      "legal-professional-services",
+      "media-entertainment",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.rapidlabs.ai",
+    "infogion_profile_url": "https://infogion.com/companies/rapidlabs/"
+  },
+  {
+    "company_name": "RebelDot",
+    "country": "Romania",
+    "industries": [
+      "financial-services",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Data Engineering & Analytics"
+    ],
+    "website_url": "https://www.rebeldot.com",
+    "infogion_profile_url": "https://infogion.com/companies/rebeldot/"
+  },
+  {
+    "company_name": "Reckonsys",
+    "country": "India",
+    "industries": [
+      "financial-services",
+      "legal-professional-services",
+      "public-sector"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.reckonsys.com",
+    "infogion_profile_url": "https://infogion.com/companies/reckonsys/"
+  },
+  {
+    "company_name": "Red Hawk Technologies",
+    "country": "United States",
+    "industries": [
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.redhawk-tech.com",
+    "infogion_profile_url": "https://infogion.com/companies/red-hawk-technologies/"
+  },
+  {
+    "company_name": "Requestum",
+    "country": "Ukraine",
+    "industries": [
+      "energy-utilities",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "Computer Vision",
+      "Data Engineering & Analytics",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://requestum.com",
+    "infogion_profile_url": "https://infogion.com/companies/requestum/"
+  },
+  {
+    "company_name": "ROCKETECH",
+    "country": "Singapore",
+    "industries": [
+      "healthcare",
+      "media-entertainment",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI"
+    ],
+    "website_url": "https://rocketech.it",
+    "infogion_profile_url": "https://infogion.com/companies/rocketech/"
+  },
+  {
+    "company_name": "Rollout IT",
+    "country": "Hungary",
+    "industries": [
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://rolloutit.net",
+    "infogion_profile_url": "https://infogion.com/companies/rollout-it/"
+  },
+  {
+    "company_name": "Rootstrap",
+    "country": "United States",
+    "industries": [
+      "healthcare",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.rootstrap.com",
+    "infogion_profile_url": "https://infogion.com/companies/rootstrap/"
+  },
+  {
+    "company_name": "RTS Labs",
+    "country": "United States",
+    "industries": [
+      "Financial Services",
+      "Logistics & Supply Chain",
+      "Real Estate & Construction"
+    ],
+    "capabilities": [
+      "Custom AI development"
+    ],
+    "website_url": "https://rtslabs.com/",
+    "infogion_profile_url": "https://infogion.com/companies/rtslabs-com-a17405b2516c/"
+  },
+  {
+    "company_name": "Rubyroid Labs",
+    "country": "Poland",
+    "industries": [
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://rubyroidlabs.com",
+    "infogion_profile_url": "https://infogion.com/companies/rubyroid-labs/"
+  },
+  {
+    "company_name": "Samyotech",
+    "country": "India",
+    "industries": [
+      "education",
+      "financial-services",
+      "manufacturing",
+      "real-estate-construction",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://samyotech.com",
+    "infogion_profile_url": "https://infogion.com/companies/samyotech/"
+  },
+  {
+    "company_name": "SAPHI",
+    "country": "Australia",
+    "industries": [
+      "energy-utilities"
+    ],
+    "capabilities": [
+      "Computer Vision",
+      "Custom AI development",
+      "Machine Learning"
+    ],
+    "website_url": "https://saphi.engineering",
+    "infogion_profile_url": "https://infogion.com/companies/saphi/"
+  },
+  {
+    "company_name": "Savvycom",
+    "country": "Vietnam",
+    "industries": [
+      "financial-services",
+      "healthcare",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://savvycomsoftware.com",
+    "infogion_profile_url": "https://infogion.com/companies/savvycom/"
+  },
+  {
+    "company_name": "ScalaCode",
+    "country": "India",
+    "industries": [
+      "financial-services",
+      "manufacturing",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.scalacode.com",
+    "infogion_profile_url": "https://infogion.com/companies/scalacode/"
+  },
+  {
+    "company_name": "Searchplex",
+    "country": "Netherlands",
+    "industries": [
+      "legal-professional-services"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://searchplex.net",
+    "infogion_profile_url": "https://infogion.com/companies/searchplex/"
+  },
+  {
+    "company_name": "Seedium",
+    "country": "Estonia",
+    "industries": [
+      "healthcare",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI"
+    ],
+    "website_url": "https://seedium.io",
+    "infogion_profile_url": "https://infogion.com/companies/seedium/"
+  },
+  {
+    "company_name": "SF AI Labs",
+    "country": "United States",
+    "industries": [
+      "financial-services",
+      "healthcare",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.sfailabs.com",
+    "infogion_profile_url": "https://infogion.com/companies/sf-ai-labs/"
+  },
+  {
+    "company_name": "SmartDev",
+    "country": "Singapore",
+    "industries": [
+      "energy-utilities",
+      "financial-services",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://smartdev.com",
+    "infogion_profile_url": "https://infogion.com/companies/smartdev/"
+  },
+  {
+    "company_name": "Snotor",
+    "country": "Latvia",
+    "industries": [
+      "healthcare",
+      "manufacturing",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Machine Learning"
+    ],
+    "website_url": "https://snotor.pro",
+    "infogion_profile_url": "https://infogion.com/companies/snotor/"
+  },
+  {
+    "company_name": "Softlandia",
+    "country": "Finland",
+    "industries": [
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://softlandia.com",
+    "infogion_profile_url": "https://infogion.com/companies/softlandia/"
+  },
+  {
+    "company_name": "Solita",
+    "country": "Finland",
+    "industries": [
+      "manufacturing",
+      "public-sector"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.solita.fi",
+    "infogion_profile_url": "https://infogion.com/companies/solita/"
+  },
+  {
+    "company_name": "SoluteLabs",
+    "country": "India",
+    "industries": [
+      "healthcare",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.solutelabs.com",
+    "infogion_profile_url": "https://infogion.com/companies/solutelabs/"
+  },
+  {
+    "company_name": "SOTechnology",
+    "country": "United Kingdom",
+    "industries": [
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development"
+    ],
+    "website_url": "https://sotechnology.ai",
+    "infogion_profile_url": "https://infogion.com/companies/sotechnology/"
+  },
+  {
+    "company_name": "Spaculus Software",
+    "country": "India",
+    "industries": [
+      "education",
+      "manufacturing",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.spaculus.com",
+    "infogion_profile_url": "https://infogion.com/companies/spaculus-software/"
+  },
+  {
+    "company_name": "Spartans AI",
+    "country": "Israel",
+    "industries": [
+      "financial-services",
+      "public-sector"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://spartans.tech",
+    "infogion_profile_url": "https://infogion.com/companies/spartans-ai/"
+  },
+  {
+    "company_name": "Stemar",
+    "country": "United Arab Emirates",
+    "industries": [
+      "legal-professional-services",
+      "manufacturing",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Generative AI"
+    ],
+    "website_url": "https://stemar.ai",
+    "infogion_profile_url": "https://infogion.com/companies/stemar/"
+  },
+  {
+    "company_name": "STX Next",
+    "country": "Poland",
+    "industries": [
+      "financial-services",
+      "manufacturing"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.stxnext.com",
+    "infogion_profile_url": "https://infogion.com/companies/stx-next/"
+  },
+  {
+    "company_name": "Superscript Systems Ltd",
+    "country": "United States",
+    "industries": [
+      "financial-services",
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://superscriptsystems.com",
+    "infogion_profile_url": "https://infogion.com/companies/superscript-systems-ltd/"
+  },
+  {
+    "company_name": "Syntalith",
+    "country": "Poland",
+    "industries": [
+      "media-entertainment",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://syntalith.ai",
+    "infogion_profile_url": "https://infogion.com/companies/syntalith/"
+  },
+  {
+    "company_name": "Tallium",
+    "country": "Netherlands",
+    "industries": [
+      "healthcare",
+      "logistics-supply-chain",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI"
+    ],
+    "website_url": "https://tallium.com",
+    "infogion_profile_url": "https://infogion.com/companies/tallium/"
+  },
+  {
+    "company_name": "TeaCode",
+    "country": "Poland",
+    "industries": [
+      "healthcare",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.teacode.io",
+    "infogion_profile_url": "https://infogion.com/companies/teacode/"
+  },
+  {
+    "company_name": "Teamvoy",
+    "country": "Ukraine",
+    "industries": [
+      "financial-services",
+      "media-entertainment",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://teamvoy.com",
+    "infogion_profile_url": "https://infogion.com/companies/teamvoy/"
+  },
+  {
+    "company_name": "Techne HQ",
+    "country": "Australia",
+    "industries": [
+      "education",
+      "financial-services",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI"
+    ],
+    "website_url": "https://technehq.io",
+    "infogion_profile_url": "https://infogion.com/companies/techne-hq/"
+  },
+  {
+    "company_name": "TechnoYuga",
+    "country": "India",
+    "industries": [
+      "manufacturing",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://technoyuga.com",
+    "infogion_profile_url": "https://infogion.com/companies/technoyuga/"
+  },
+  {
+    "company_name": "Techstack",
+    "country": "Poland",
+    "industries": [
+      "energy-utilities",
+      "media-entertainment",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://tech-stack.com",
+    "infogion_profile_url": "https://infogion.com/companies/techstack/"
+  },
+  {
+    "company_name": "TensorSoft AI",
+    "country": "India",
+    "industries": [
+      "financial-services",
+      "healthcare",
+      "manufacturing",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.tensorsoft.ai",
+    "infogion_profile_url": "https://infogion.com/companies/tensorsoft-ai/"
+  },
+  {
+    "company_name": "Tensorway",
+    "country": "Spain",
+    "industries": [
+      "financial-services",
+      "legal-professional-services"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.tensorway.com",
+    "infogion_profile_url": "https://infogion.com/companies/tensorway/"
+  },
+  {
+    "company_name": "Teque",
+    "country": "United Kingdom",
+    "industries": [
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.teque.co.uk",
+    "infogion_profile_url": "https://infogion.com/companies/teque/"
+  },
+  {
+    "company_name": "Tessafold",
+    "country": "Saudi Arabia",
+    "industries": [
+      "financial-services",
+      "media-entertainment",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://tessafold.com",
+    "infogion_profile_url": "https://infogion.com/companies/tessafold/"
+  },
+  {
+    "company_name": "The NineHertz",
+    "country": "India",
+    "industries": [
+      "financial-services",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://theninehertz.com",
+    "infogion_profile_url": "https://infogion.com/companies/the-ninehertz/"
+  },
+  {
+    "company_name": "ThirdEye Data",
+    "country": "United States",
+    "industries": [
+      "energy-utilities",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://thirdeyedata.ai",
+    "infogion_profile_url": "https://infogion.com/companies/thirdeye-data/"
+  },
+  {
+    "company_name": "Travancore Analytics",
+    "country": "United States",
+    "industries": [
+      "healthcare",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.travancoreanalytics.com",
+    "infogion_profile_url": "https://infogion.com/companies/travancore-analytics/"
+  },
+  {
+    "company_name": "Trigma",
+    "country": "India",
+    "industries": [
+      "energy-utilities",
+      "healthcare",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://trigma.com",
+    "infogion_profile_url": "https://infogion.com/companies/trigma/"
+  },
+  {
+    "company_name": "TTT Studios",
+    "country": "Canada",
+    "industries": [
+      "energy-utilities",
+      "financial-services"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Computer Vision",
+      "Data Engineering & Analytics",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://ttt.studio",
+    "infogion_profile_url": "https://infogion.com/companies/ttt-studios/"
+  },
+  {
+    "company_name": "TVL Tech",
+    "country": "Romania",
+    "industries": [
+      "media-entertainment",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.tvl.tech",
+    "infogion_profile_url": "https://infogion.com/companies/tvl-tech/"
+  },
+  {
+    "company_name": "TwoHundred.ai",
+    "country": "United Arab Emirates",
+    "industries": [
+      "manufacturing",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI"
+    ],
+    "website_url": "https://twohundred.ai",
+    "infogion_profile_url": "https://infogion.com/companies/twohundred-ai/"
+  },
+  {
+    "company_name": "Ultrashield Technology",
+    "country": "India",
+    "industries": [
+      "healthcare",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://ultrashieldtechnology.com",
+    "infogion_profile_url": "https://infogion.com/companies/ultrashield-technology/"
+  },
+  {
+    "company_name": "Unico Connect",
+    "country": "India",
+    "industries": [
+      "education",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://unicoconnect.com",
+    "infogion_profile_url": "https://infogion.com/companies/unico-connect/"
+  },
+  {
+    "company_name": "Unikie",
+    "country": "Finland",
+    "industries": [
+      "healthcare",
+      "logistics-supply-chain",
+      "manufacturing"
+    ],
+    "capabilities": [
+      "Computer Vision",
+      "Custom AI development",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.unikie.com",
+    "infogion_profile_url": "https://infogion.com/companies/unikie/"
+  },
+  {
+    "company_name": "Unnic AI",
+    "country": "Spain",
+    "industries": [
+      "manufacturing",
+      "real-estate-construction"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.unnic.ai",
+    "infogion_profile_url": "https://infogion.com/companies/unnic-ai/"
+  },
+  {
+    "company_name": "Unthinkable Solutions",
+    "country": "India",
+    "industries": [
+      "healthcare",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.unthinkable.co",
+    "infogion_profile_url": "https://infogion.com/companies/unthinkable-solutions/"
+  },
+  {
+    "company_name": "Vahue",
+    "country": "United Kingdom",
+    "industries": [
+      "healthcare",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.vahue.ai",
+    "infogion_profile_url": "https://infogion.com/companies/vahue/"
+  },
+  {
+    "company_name": "Valletta.Software",
+    "country": "Malta",
+    "industries": [
+      "education",
+      "financial-services"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://vallettasoftware.com",
+    "infogion_profile_url": "https://infogion.com/companies/valletta-software/"
+  },
+  {
+    "company_name": "Vectorium labs",
+    "country": "United States",
+    "industries": [
+      "healthcare",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://vectoriumlabs.com",
+    "infogion_profile_url": "https://infogion.com/companies/vectorium-labs/"
+  },
+  {
+    "company_name": "Voreli AI",
+    "country": "United States",
+    "industries": [
+      "logistics-supply-chain"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.voreli.ai",
+    "infogion_profile_url": "https://infogion.com/companies/voreli-ai/"
+  },
+  {
+    "company_name": "Warp Development",
+    "country": "South Africa",
+    "industries": [
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.warpdevelopment.com",
+    "infogion_profile_url": "https://infogion.com/companies/warp-development/"
+  },
+  {
+    "company_name": "Wavect GmbH",
+    "country": "Austria",
+    "industries": [
+      "education",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://wavect.io",
+    "infogion_profile_url": "https://infogion.com/companies/wavect-gmbh/"
+  },
+  {
+    "company_name": "WEBSENSA",
+    "country": "Poland",
+    "industries": [
+      "energy-utilities",
+      "financial-services",
+      "media-entertainment",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://websensa.com",
+    "infogion_profile_url": "https://infogion.com/companies/websensa/"
+  },
+  {
+    "company_name": "Webuters Technologies Pvt. Ltd.",
+    "country": "India",
+    "industries": [
+      "education",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://www.webuters.com",
+    "infogion_profile_url": "https://infogion.com/companies/webuters-technologies-pvt-ltd/"
+  },
+  {
+    "company_name": "WhiteCube.ai",
+    "country": "United States",
+    "industries": [
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://whitecube.ai",
+    "infogion_profile_url": "https://infogion.com/companies/whitecube-ai/"
+  },
+  {
+    "company_name": "WiserBrand",
+    "country": "United States",
+    "industries": [
+      "logistics-supply-chain",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Generative AI"
+    ],
+    "website_url": "https://wiserbrand.com",
+    "infogion_profile_url": "https://infogion.com/companies/wiserbrand/"
+  },
+  {
+    "company_name": "Wizard Labs",
+    "country": "Canada",
+    "industries": [
+      "education",
+      "real-estate-construction",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://wizardlabs.com",
+    "infogion_profile_url": "https://infogion.com/companies/wizard-labs/"
+  },
+  {
+    "company_name": "Wronit Technocraft Pvt. Ltd",
+    "country": "United Arab Emirates",
+    "industries": [
+      "financial-services",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://itswronit.com",
+    "infogion_profile_url": "https://infogion.com/companies/wronit-technocraft-pvt-ltd/"
+  },
+  {
+    "company_name": "Wve Labs",
+    "country": "United States",
+    "industries": [
+      "education",
+      "real-estate-construction",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://wvelabs.com",
+    "infogion_profile_url": "https://infogion.com/companies/wve-labs/"
+  },
+  {
+    "company_name": "X2 Labs",
+    "country": "Romania",
+    "industries": [
+      "education",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "AI Consulting & Integration",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://x2labs.ai",
+    "infogion_profile_url": "https://infogion.com/companies/x2-labs/"
+  },
+  {
+    "company_name": "YeasiTech",
+    "country": "India",
+    "industries": [
+      "logistics-supply-chain",
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://yeasitech.com",
+    "infogion_profile_url": "https://infogion.com/companies/yeasitech/"
+  },
+  {
+    "company_name": "Zarego",
+    "country": "Argentina",
+    "industries": [
+      "energy-utilities",
+      "healthcare",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Custom AI development",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://zarego.com",
+    "infogion_profile_url": "https://infogion.com/companies/zarego/"
+  },
+  {
+    "company_name": "Zentavor",
+    "country": "United Arab Emirates",
+    "industries": [
+      "financial-services",
+      "manufacturing",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://zentavor.com",
+    "infogion_profile_url": "https://infogion.com/companies/zentavor/"
+  },
+  {
+    "company_name": "Zfort Group",
+    "country": "United States",
+    "industries": [
+      "energy-utilities",
+      "manufacturing",
+      "media-entertainment",
+      "real-estate-construction",
+      "retail-ecommerce"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Computer Vision",
+      "Custom AI development",
+      "Generative AI",
+      "Machine Learning"
+    ],
+    "website_url": "https://www.zfort.com",
+    "infogion_profile_url": "https://infogion.com/companies/zfort-group/"
+  },
+  {
+    "company_name": "Zluck Solutions",
+    "country": "India",
+    "industries": [
+      "media-entertainment"
+    ],
+    "capabilities": [
+      "AI Agents & Automation",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://zluck.com",
+    "infogion_profile_url": "https://infogion.com/companies/zluck-solutions/"
+  },
+  {
+    "company_name": "ZONE3000",
+    "country": "United Kingdom",
+    "industries": [
+      "manufacturing",
+      "retail-ecommerce",
+      "technology-software"
+    ],
+    "capabilities": [
+      "AI Consulting & Integration",
+      "Data Engineering & Analytics",
+      "Generative AI",
+      "Machine Learning",
+      "NLP & Conversational AI"
+    ],
+    "website_url": "https://zone3000.com",
+    "infogion_profile_url": "https://infogion.com/companies/zone3000/"
+  }
+]

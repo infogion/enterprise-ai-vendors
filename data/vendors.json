@@ -98,6 +98,23 @@
     "infogion_profile_url": "https://infogion.com/companies/accedia/"
   },
   {
+    "company_name": "Accubits",
+    "country": "India",
+    "industries": [
+      "Education",
+      "Financial Services",
+      "Healthcare",
+      "Legal & Professional Services",
+      "Public Sector",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Generative AI development"
+    ],
+    "website_url": "https://accubits.com/",
+    "infogion_profile_url": "https://infogion.com/companies/accubits-com-016a360e1d52/"
+  },
+  {
     "company_name": "Achievion Solutions",
     "country": "United States",
     "industries": [
@@ -175,6 +192,19 @@
     "infogion_profile_url": "https://infogion.com/companies/ahex-technologies/"
   },
   {
+    "company_name": "AI by Design",
+    "country": "Australia",
+    "industries": [
+      "Construction",
+      "Real Estate & Construction"
+    ],
+    "capabilities": [
+      "AI agents and automation"
+    ],
+    "website_url": "https://aibydesign.solutions/",
+    "infogion_profile_url": "https://infogion.com/companies/aibydesign-solutions-fe773698a6cc/"
+  },
+  {
     "company_name": "AI Integrator",
     "country": "India",
     "industries": [
@@ -189,6 +219,59 @@
     ],
     "website_url": "https://aiintegrator.in",
     "infogion_profile_url": "https://infogion.com/companies/ai-integrator/"
+  },
+  {
+    "company_name": "AI Superior",
+    "country": "Germany",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Legal & Professional Services"
+    ],
+    "capabilities": [
+      "AI consulting and development"
+    ],
+    "website_url": "https://aisuperior.com/",
+    "infogion_profile_url": "https://infogion.com/companies/aisuperior-com-0059733bafc2/"
+  },
+  {
+    "company_name": "AI Technocrats",
+    "country": "India",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Manufacturing",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Custom AI and ML development"
+    ],
+    "website_url": "https://aitechnocrats.com/",
+    "infogion_profile_url": "https://infogion.com/companies/aitechnocrats-com-5181b8cd11a6/"
+  },
+  {
+    "company_name": "Aiimi",
+    "country": "United Kingdom",
+    "industries": [
+      "Financial services",
+      "Legal & Professional Services",
+      "Professional services"
+    ],
+    "capabilities": [
+      "Enterprise data and AI"
+    ],
+    "website_url": "https://aiimi.com/",
+    "infogion_profile_url": "https://infogion.com/companies/aiimi-com-8ea47dcd5520/"
+  },
+  {
+    "company_name": "Ailoitte",
+    "country": "India",
+    "industries": [],
+    "capabilities": [
+      "AI development"
+    ],
+    "website_url": "https://www.ailoitte.com/",
+    "infogion_profile_url": "https://infogion.com/companies/ailoitte-com-0552fe7d9371/"
   },
   {
     "company_name": "aiMonkey",
@@ -239,6 +322,42 @@
     "infogion_profile_url": "https://infogion.com/companies/airdev/"
   },
   {
+    "company_name": "AISOMA",
+    "country": "Germany",
+    "industries": [],
+    "capabilities": [
+      "Private AI"
+    ],
+    "website_url": "https://aisoma.de/",
+    "infogion_profile_url": "https://infogion.com/companies/aisoma-de-527d6a0b3bf6/"
+  },
+  {
+    "company_name": "AITAD",
+    "country": "Germany",
+    "industries": [
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Edge AI"
+    ],
+    "website_url": "https://aitad.de/",
+    "infogion_profile_url": "https://infogion.com/companies/aitad-de-e3a5a146ba83/"
+  },
+  {
+    "company_name": "Alexander Thamm",
+    "country": "Germany",
+    "industries": [
+      "Energy & Utilities",
+      "Financial Services",
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Enterprise AI consulting"
+    ],
+    "website_url": "https://www.alexanderthamm.com/en/",
+    "infogion_profile_url": "https://infogion.com/companies/alexanderthamm-com-923d31e23500/"
+  },
+  {
     "company_name": "Algomine",
     "country": "Poland",
     "industries": [
@@ -257,6 +376,36 @@
     ],
     "website_url": "https://algomine.ai",
     "infogion_profile_url": "https://infogion.com/companies/algomine/"
+  },
+  {
+    "company_name": "Algoscale",
+    "country": "United States",
+    "industries": [
+      "Healthcare"
+    ],
+    "capabilities": [
+      "AI development"
+    ],
+    "website_url": "https://algoscale.com/",
+    "infogion_profile_url": "https://infogion.com/companies/algoscale-com-6fcc1b53e98a/"
+  },
+  {
+    "company_name": "Alice Labs",
+    "country": "Sweden",
+    "industries": [
+      "Financial Services",
+      "Legal & Professional Services",
+      "Manufacturing",
+      "Media & Entertainment",
+      "Public Sector",
+      "Retail & E-commerce",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "Enterprise AI agents and automation"
+    ],
+    "website_url": "https://alicelabs.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/alicelabs-ai-a074f4533fde/"
   },
   {
     "company_name": "Alltegrio",
@@ -279,6 +428,20 @@
     "infogion_profile_url": "https://infogion.com/companies/alltegrio/"
   },
   {
+    "company_name": "AltaML",
+    "country": "Canada",
+    "industries": [
+      "Energy & Utilities",
+      "Public Sector",
+      "Real Estate & Construction"
+    ],
+    "capabilities": [
+      "Applied AI consulting"
+    ],
+    "website_url": "https://altaml.com/",
+    "infogion_profile_url": "https://infogion.com/companies/altaml-com-70aa001eb43b/"
+  },
+  {
     "company_name": "Ambit AI",
     "country": "New Zealand",
     "industries": [
@@ -294,6 +457,83 @@
     ],
     "website_url": "https://ambit.ai",
     "infogion_profile_url": "https://infogion.com/companies/ambit-ai/"
+  },
+  {
+    "company_name": "Ambolt AI",
+    "country": "Denmark",
+    "industries": [
+      "Logistics & Supply Chain",
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Applied ML"
+    ],
+    "website_url": "https://ambolt.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/ambolt-ai-9472d0dc7372/"
+  },
+  {
+    "company_name": "Ample Insight",
+    "country": "Canada",
+    "industries": [
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Retail & E-commerce",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "Applied AI"
+    ],
+    "website_url": "https://ampleinsight.com/",
+    "infogion_profile_url": "https://infogion.com/companies/ampleinsight-com-d8b2ce56b228/"
+  },
+  {
+    "company_name": "Amsterdam Data Collective",
+    "country": "Netherlands",
+    "industries": [
+      "Agriculture and food",
+      "Aviation",
+      "Healthcare",
+      "Life sciences",
+      "Logistics & Supply Chain",
+      "Public sector"
+    ],
+    "capabilities": [
+      "Data and AI consulting"
+    ],
+    "website_url": "https://adc-consulting.com/",
+    "infogion_profile_url": "https://infogion.com/companies/adc-consulting-com-937498d2429a/"
+  },
+  {
+    "company_name": "Anadea",
+    "country": "Spain",
+    "industries": [
+      "Financial Services",
+      "Legal & Professional Services",
+      "Retail & E-commerce",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "AI-enabled software development"
+    ],
+    "website_url": "https://anadea.info/",
+    "infogion_profile_url": "https://infogion.com/companies/anadea-info-c4fd2d4dc371/"
+  },
+  {
+    "company_name": "Analytics Engines",
+    "country": "United Kingdom",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Media & Entertainment",
+      "Public Sector"
+    ],
+    "capabilities": [
+      "AI strategy"
+    ],
+    "website_url": "https://analyticsengines.com/",
+    "infogion_profile_url": "https://infogion.com/companies/analyticsengines-com-a29ce4802675/"
   },
   {
     "company_name": "Antire",
@@ -361,6 +601,29 @@
     "infogion_profile_url": "https://infogion.com/companies/apiko/"
   },
   {
+    "company_name": "Aplied.ai",
+    "country": "Denmark",
+    "industries": [
+      "Industrial operations",
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Industrial AI implementation"
+    ],
+    "website_url": "https://aplied.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/aplied-ai-5f8a9900494f/"
+  },
+  {
+    "company_name": "Appify",
+    "country": "Ireland",
+    "industries": [],
+    "capabilities": [
+      "AI solutions and integration"
+    ],
+    "website_url": "https://www.appify.digital/",
+    "infogion_profile_url": "https://infogion.com/companies/appify-digital-f8484968eab9/"
+  },
+  {
     "company_name": "AppLeute",
     "country": "Germany",
     "industries": [
@@ -375,6 +638,33 @@
     ],
     "website_url": "https://www.appleute.de",
     "infogion_profile_url": "https://infogion.com/companies/appleute/"
+  },
+  {
+    "company_name": "Applied Data Science Partners",
+    "country": "United Kingdom",
+    "industries": [
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Public Sector",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "AI engineering"
+    ],
+    "website_url": "https://adsp.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/adsp-ai-740b20282310/"
+  },
+  {
+    "company_name": "appliedAI Initiative GmbH",
+    "country": "Germany",
+    "industries": [
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Enterprise AI engineering and implementation"
+    ],
+    "website_url": "https://www.appliedai.de/en/",
+    "infogion_profile_url": "https://infogion.com/companies/appliedai-de-51f9cc172d1d/"
   },
   {
     "company_name": "AppMakers USA",
@@ -396,6 +686,37 @@
     "infogion_profile_url": "https://infogion.com/companies/appmakers-usa/"
   },
   {
+    "company_name": "Apriorit",
+    "country": "United States",
+    "industries": [
+      "Financial Services"
+    ],
+    "capabilities": [
+      "Secure AI development"
+    ],
+    "website_url": "https://www.apriorit.com/",
+    "infogion_profile_url": "https://infogion.com/companies/apriorit-com-353ce2851c75/"
+  },
+  {
+    "company_name": "Aptus Data Labs",
+    "country": "India",
+    "industries": [
+      "Financial Services",
+      "Fintech",
+      "Global business services",
+      "Healthcare",
+      "Manufacturing",
+      "Pharma",
+      "Retail",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Enterprise analytics and AI"
+    ],
+    "website_url": "https://aptusdatalabs.com/",
+    "infogion_profile_url": "https://infogion.com/companies/aptusdatalabs-com-698c00891369/"
+  },
+  {
     "company_name": "Apzumi",
     "country": "Poland",
     "industries": [
@@ -410,6 +731,19 @@
     ],
     "website_url": "https://www.apzumi.com",
     "infogion_profile_url": "https://infogion.com/companies/apzumi/"
+  },
+  {
+    "company_name": "Architech",
+    "country": "Canada",
+    "industries": [
+      "Financial Services",
+      "Healthcare"
+    ],
+    "capabilities": [
+      "AI workflow transformation"
+    ],
+    "website_url": "https://www.architech.ca/",
+    "infogion_profile_url": "https://infogion.com/companies/architech-ca-74d063b9ed7d/"
   },
   {
     "company_name": "Ardas",
@@ -428,6 +762,20 @@
     ],
     "website_url": "https://ardas-it.com",
     "infogion_profile_url": "https://infogion.com/companies/ardas/"
+  },
+  {
+    "company_name": "Arinco",
+    "country": "Australia",
+    "industries": [
+      "Financial services",
+      "Insurance",
+      "Mining"
+    ],
+    "capabilities": [
+      "Enterprise AI implementation"
+    ],
+    "website_url": "https://arinco.com.au/",
+    "infogion_profile_url": "https://infogion.com/companies/arinco-com-au-cf1a864b583c/"
   },
   {
     "company_name": "Aristek Systems",
@@ -450,6 +798,30 @@
     ],
     "website_url": "https://aristeksystems.com",
     "infogion_profile_url": "https://infogion.com/companies/aristek-systems/"
+  },
+  {
+    "company_name": "Attercop",
+    "country": "United Kingdom",
+    "industries": [
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "Agentic AI"
+    ],
+    "website_url": "https://attercop.com/",
+    "infogion_profile_url": "https://infogion.com/companies/attercop-com-0a26833ca07d/"
+  },
+  {
+    "company_name": "Autor",
+    "country": "Canada",
+    "industries": [
+      "Healthcare"
+    ],
+    "capabilities": [
+      "Custom AI development"
+    ],
+    "website_url": "https://www.autor.ca/",
+    "infogion_profile_url": "https://infogion.com/companies/autor-ca-7bc9701fddda/"
   },
   {
     "company_name": "Aviara Labs",
@@ -487,6 +859,23 @@
     "infogion_profile_url": "https://infogion.com/companies/axented/"
   },
   {
+    "company_name": "Azilen Technologies",
+    "country": "United States",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Retail & E-commerce",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "Enterprise AI development"
+    ],
+    "website_url": "https://www.azilen.com/",
+    "infogion_profile_url": "https://infogion.com/companies/azilen-com-b0915d22f936/"
+  },
+  {
     "company_name": "Azumo",
     "country": "United States",
     "industries": [
@@ -500,6 +889,34 @@
     ],
     "website_url": "https://azumo.com/",
     "infogion_profile_url": "https://infogion.com/companies/azumo-com-ac4cb45f2418/"
+  },
+  {
+    "company_name": "b.telligent",
+    "country": "Germany",
+    "industries": [
+      "Financial Services",
+      "Manufacturing",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "Data and AI consulting"
+    ],
+    "website_url": "https://www.btelligent.com/en",
+    "infogion_profile_url": "https://infogion.com/companies/btelligent-com-e95b367c1392/"
+  },
+  {
+    "company_name": "Bison & Bird",
+    "country": "Canada",
+    "industries": [
+      "Finance",
+      "Financial Services",
+      "Travel"
+    ],
+    "capabilities": [
+      "AI-enabled business modernization"
+    ],
+    "website_url": "https://www.teambisonandbird.com/",
+    "infogion_profile_url": "https://infogion.com/companies/teambisonandbird-com-43ad35e11d11/"
   },
   {
     "company_name": "Blockstars Technology",
@@ -516,6 +933,20 @@
     ],
     "website_url": "https://www.blockstars.com.au",
     "infogion_profile_url": "https://infogion.com/companies/blockstars-technology/"
+  },
+  {
+    "company_name": "BlueLabel",
+    "country": "United States",
+    "industries": [
+      "Financial Services",
+      "Real Estate & Construction",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "Generative AI implementation"
+    ],
+    "website_url": "https://www.bluelabellabs.com/",
+    "infogion_profile_url": "https://infogion.com/companies/bluelabellabs-com-96c411faa6ab/"
   },
   {
     "company_name": "BlueMetrics",
@@ -568,6 +999,32 @@
     "infogion_profile_url": "https://infogion.com/companies/botscrew/"
   },
   {
+    "company_name": "Brainpool AI",
+    "country": "United Kingdom",
+    "industries": [
+      "Financial Services",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Custom AI consulting"
+    ],
+    "website_url": "https://brainpool.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/brainpool-ai-fdcc2236700f/"
+  },
+  {
+    "company_name": "Brocoders",
+    "country": "Estonia",
+    "industries": [
+      "Manufacturing",
+      "Real Estate & Construction"
+    ],
+    "capabilities": [
+      "AI product development"
+    ],
+    "website_url": "https://brocoders.com/",
+    "infogion_profile_url": "https://infogion.com/companies/brocoders-com-ec1f04214e26/"
+  },
+  {
     "company_name": "Buildable Custom Software",
     "country": "United States",
     "industries": [
@@ -616,6 +1073,22 @@
     "infogion_profile_url": "https://infogion.com/companies/calidad-technolab/"
   },
   {
+    "company_name": "Camden AI",
+    "country": "United Kingdom",
+    "industries": [
+      "Education",
+      "Financial Services",
+      "Healthcare",
+      "Media & Entertainment",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Enterprise AI consulting and development"
+    ],
+    "website_url": "https://www.camdenai.com/",
+    "infogion_profile_url": "https://infogion.com/companies/camdenai-com-5f65de313547/"
+  },
+  {
     "company_name": "Campfire AI",
     "country": "Belgium",
     "industries": [
@@ -630,6 +1103,18 @@
     ],
     "website_url": "https://www.thecampfire.ai",
     "infogion_profile_url": "https://infogion.com/companies/campfire-ai/"
+  },
+  {
+    "company_name": "Capacit",
+    "country": "Denmark",
+    "industries": [
+      "Financial Services"
+    ],
+    "capabilities": [
+      "Agentic AI"
+    ],
+    "website_url": "https://capacit.com/",
+    "infogion_profile_url": "https://infogion.com/companies/capacit-com-e96ba83780cc/"
   },
   {
     "company_name": "CAPLAN ARTIFICIAL",
@@ -712,6 +1197,18 @@
     "infogion_profile_url": "https://infogion.com/companies/citric-sheep/"
   },
   {
+    "company_name": "Citrusbug Technolabs",
+    "country": "United States",
+    "industries": [
+      "Financial Services"
+    ],
+    "capabilities": [
+      "AI implementation"
+    ],
+    "website_url": "https://citrusbug.com/",
+    "infogion_profile_url": "https://infogion.com/companies/citrusbug-com-ed4bf53a4b86/"
+  },
+  {
     "company_name": "Clockwise Software",
     "country": "United Kingdom",
     "industries": [
@@ -744,6 +1241,20 @@
     ],
     "website_url": "https://www.cloudflight.io",
     "infogion_profile_url": "https://infogion.com/companies/cloudflight/"
+  },
+  {
+    "company_name": "CloudMile",
+    "country": "Singapore",
+    "industries": [
+      "Cloud technology",
+      "Healthcare",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "Cloud AI solutions"
+    ],
+    "website_url": "https://cloudmile.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/cloudmile-ai-ed2fbee264c2/"
   },
   {
     "company_name": "Clustr",
@@ -796,6 +1307,18 @@
     "infogion_profile_url": "https://infogion.com/companies/codegeeks-solutions/"
   },
   {
+    "company_name": "Codellent",
+    "country": "Denmark",
+    "industries": [
+      "Legal & Professional Services"
+    ],
+    "capabilities": [
+      "Agentic AI"
+    ],
+    "website_url": "https://codellent.com/",
+    "infogion_profile_url": "https://infogion.com/companies/codellent-com-92875f96ee87/"
+  },
+  {
     "company_name": "Codino",
     "country": "Poland",
     "industries": [
@@ -811,6 +1334,45 @@
     ],
     "website_url": "https://codino.pl",
     "infogion_profile_url": "https://infogion.com/companies/codino/"
+  },
+  {
+    "company_name": "Codon Consulting",
+    "country": "Sweden",
+    "industries": [
+      "Manufacturing",
+      "Public Sector"
+    ],
+    "capabilities": [
+      "Industrial AI"
+    ],
+    "website_url": "https://codon.se/",
+    "infogion_profile_url": "https://infogion.com/companies/codon-se-a86438a6ef1b/"
+  },
+  {
+    "company_name": "Coefficient Systems",
+    "country": "United Kingdom",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "ML engineering"
+    ],
+    "website_url": "https://coefficient.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/coefficient-ai-02ac8c88cd02/"
+  },
+  {
+    "company_name": "Contiamo",
+    "country": "Germany",
+    "industries": [
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "GenAI"
+    ],
+    "website_url": "https://contiamo.com/",
+    "infogion_profile_url": "https://infogion.com/companies/contiamo-com-b6e11df2beff/"
   },
   {
     "company_name": "CopilotHQ",
@@ -831,6 +1393,50 @@
     "infogion_profile_url": "https://infogion.com/companies/copilothq/"
   },
   {
+    "company_name": "COXIT",
+    "country": "Ukraine",
+    "industries": [
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Machine learning engineering"
+    ],
+    "website_url": "https://coxit.co/",
+    "infogion_profile_url": "https://infogion.com/companies/coxit-co-75ab1fac20a5/"
+  },
+  {
+    "company_name": "CQM",
+    "country": "Netherlands",
+    "industries": [
+      "Energy & Utilities",
+      "Logistics & Supply Chain",
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Decision AI"
+    ],
+    "website_url": "https://cqm.nl/",
+    "infogion_profile_url": "https://infogion.com/companies/cqm-nl-f8846707d45e/"
+  },
+  {
+    "company_name": "Crest Infosystems",
+    "country": "India",
+    "industries": [
+      "Education",
+      "Financial Services",
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Real Estate & Construction",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Enterprise AI solutions"
+    ],
+    "website_url": "https://www.crestinfosystems.com/",
+    "infogion_profile_url": "https://infogion.com/companies/crestinfosystems-com-9ae7c6c7ed33/"
+  },
+  {
     "company_name": "Croissant & Baguette",
     "country": "Australia",
     "industries": [
@@ -843,6 +1449,64 @@
     ],
     "website_url": "https://croissantbaguette.com.au",
     "infogion_profile_url": "https://infogion.com/companies/croissant-baguette/"
+  },
+  {
+    "company_name": "Crux Digits",
+    "country": "Netherlands",
+    "industries": [
+      "Agriculture",
+      "Banking",
+      "Construction",
+      "Education",
+      "Energy",
+      "Energy & Utilities",
+      "Financial Services",
+      "Healthcare",
+      "Insurance",
+      "Logistics",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Maritime",
+      "Pharma",
+      "Public sector",
+      "Real Estate & Construction",
+      "Retail",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Applied AI engineering"
+    ],
+    "website_url": "https://cruxdigits.nl/",
+    "infogion_profile_url": "https://infogion.com/companies/cruxdigits-nl-48d6cbceb0f1/"
+  },
+  {
+    "company_name": "CVM Data Sciences",
+    "country": "Canada",
+    "industries": [
+      "Manufacturing",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "Applied ML"
+    ],
+    "website_url": "https://cvmds.ca/",
+    "infogion_profile_url": "https://infogion.com/companies/cvmds-ca-0e52fd240d71/"
+  },
+  {
+    "company_name": "D ONE",
+    "country": "Switzerland",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Insurance",
+      "Retail",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Enterprise data and AI engineering"
+    ],
+    "website_url": "https://d-one.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/d-one-ai-8022db82fd63/"
   },
   {
     "company_name": "DAIN Studios",
@@ -898,6 +1562,92 @@
     "infogion_profile_url": "https://infogion.com/companies/data-monsters/"
   },
   {
+    "company_name": "Data Science Lab",
+    "country": "Netherlands",
+    "industries": [
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Public transport"
+    ],
+    "capabilities": [
+      "Enterprise AI implementation"
+    ],
+    "website_url": "https://datasciencelab.nl/",
+    "infogion_profile_url": "https://infogion.com/companies/datasciencelab-nl-2763c797c924/"
+  },
+  {
+    "company_name": "Datacation",
+    "country": "Netherlands",
+    "industries": [
+      "Legal & Professional Services",
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Applied AI"
+    ],
+    "website_url": "https://datacation.nl/",
+    "infogion_profile_url": "https://infogion.com/companies/datacation-nl-08a63b50ab25/"
+  },
+  {
+    "company_name": "DataChef",
+    "country": "Netherlands",
+    "industries": [
+      "Retail & E-commerce",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "Production AI"
+    ],
+    "website_url": "https://datachef.co/",
+    "infogion_profile_url": "https://infogion.com/companies/datachef-co-a2ab26b6f832/"
+  },
+  {
+    "company_name": "DATAFOREST",
+    "country": "Ukraine",
+    "industries": [
+      "Financial Services",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Generative AI"
+    ],
+    "website_url": "https://dataforest.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/dataforest-ai-bb183ef337aa/"
+  },
+  {
+    "company_name": "DataNorth AI",
+    "country": "Netherlands",
+    "industries": [
+      "HR",
+      "Logistics & Supply Chain",
+      "Public sector",
+      "Transport"
+    ],
+    "capabilities": [
+      "AI implementation"
+    ],
+    "website_url": "https://datanorth.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/datanorth-ai-03d124cd3b13/"
+  },
+  {
+    "company_name": "DataOx",
+    "country": "Estonia",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Legal & Professional Services",
+      "Real Estate & Construction",
+      "Retail & E-commerce",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "AI-enabled data processing"
+    ],
+    "website_url": "https://data-ox.com/",
+    "infogion_profile_url": "https://infogion.com/companies/data-ox-com-5fa9c3314895/"
+  },
+  {
     "company_name": "datarockets",
     "country": "Canada",
     "industries": [
@@ -912,6 +1662,60 @@
     ],
     "website_url": "https://datarockets.com",
     "infogion_profile_url": "https://infogion.com/companies/datarockets/"
+  },
+  {
+    "company_name": "DataRoot Labs",
+    "country": "Ukraine",
+    "industries": [],
+    "capabilities": [
+      "Custom AI R&D"
+    ],
+    "website_url": "https://datarootlabs.com/",
+    "infogion_profile_url": "https://infogion.com/companies/datarootlabs-com-5a30cbf5eaf2/"
+  },
+  {
+    "company_name": "Datasolut",
+    "country": "Germany",
+    "industries": [
+      "Financial Services",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "ML engineering"
+    ],
+    "website_url": "https://datasolut.com/",
+    "infogion_profile_url": "https://infogion.com/companies/datasolut-com-37d30c73ec69/"
+  },
+  {
+    "company_name": "DataToBiz",
+    "country": "India",
+    "industries": [
+      "Education",
+      "Financial Services",
+      "Manufacturing",
+      "Retail & E-commerce",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "AI agent development"
+    ],
+    "website_url": "https://www.datatobiz.com/",
+    "infogion_profile_url": "https://infogion.com/companies/datatobiz-com-35069829de46/"
+  },
+  {
+    "company_name": "Datatonic",
+    "country": "United Kingdom",
+    "industries": [
+      "Advertising",
+      "Financial Services",
+      "Insurance",
+      "Shared services"
+    ],
+    "capabilities": [
+      "Cloud AI and ML implementation"
+    ],
+    "website_url": "https://datatonic.com/",
+    "infogion_profile_url": "https://infogion.com/companies/datatonic-com-9820a557ed06/"
   },
   {
     "company_name": "Datsugi",
@@ -982,6 +1786,72 @@
     "infogion_profile_url": "https://infogion.com/companies/debut-infotech/"
   },
   {
+    "company_name": "Dedicatted",
+    "country": "Canada",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "AI engineering"
+    ],
+    "website_url": "https://dedicatted.com/",
+    "infogion_profile_url": "https://infogion.com/companies/dedicatted-com-28f61a275305/"
+  },
+  {
+    "company_name": "Deepiotics",
+    "country": "India",
+    "industries": [
+      "Healthcare"
+    ],
+    "capabilities": [
+      "AI automation"
+    ],
+    "website_url": "https://www.deepiotics.com/",
+    "infogion_profile_url": "https://infogion.com/companies/deepiotics-com-4e1f4ea50792/"
+  },
+  {
+    "company_name": "deepsense.ai",
+    "country": "Poland",
+    "industries": [
+      "Customer support"
+    ],
+    "capabilities": [
+      "Production AI engineering"
+    ],
+    "website_url": "https://deepsense.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/deepsense-ai-ca11dfc44bbf/"
+  },
+  {
+    "company_name": "Deligence Technologies",
+    "country": "Canada",
+    "industries": [
+      "Real Estate & Construction"
+    ],
+    "capabilities": [
+      "AI automation"
+    ],
+    "website_url": "https://www.deligence.com/",
+    "infogion_profile_url": "https://infogion.com/companies/deligence-com-c76892387ddb/"
+  },
+  {
+    "company_name": "deltAlyz",
+    "country": "Canada",
+    "industries": [
+      "Energy & Utilities",
+      "Manufacturing",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "AI software solutions"
+    ],
+    "website_url": "https://deltalyz.com/",
+    "infogion_profile_url": "https://infogion.com/companies/deltalyz-com-e2e93d06655a/"
+  },
+  {
     "company_name": "Denologix",
     "country": "Canada",
     "industries": [
@@ -997,6 +1867,49 @@
     ],
     "website_url": "https://denologix.com",
     "infogion_profile_url": "https://infogion.com/companies/denologix/"
+  },
+  {
+    "company_name": "DestiLabs",
+    "country": "Estonia",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Real Estate & Construction",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "AI agents and RAG"
+    ],
+    "website_url": "https://www.destilabs.com/",
+    "infogion_profile_url": "https://infogion.com/companies/destilabs-com-0855b7c9796b/"
+  },
+  {
+    "company_name": "DEUS",
+    "country": "Netherlands",
+    "industries": [
+      "Energy",
+      "Energy & Utilities",
+      "Real estate",
+      "Real Estate & Construction"
+    ],
+    "capabilities": [
+      "Human-centered AI engineering"
+    ],
+    "website_url": "https://deus.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/deus-ai-2f8531ad2130/"
+  },
+  {
+    "company_name": "Devex Hub",
+    "country": "India",
+    "industries": [
+      "Financial Services",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "AI agents and automation"
+    ],
+    "website_url": "https://devexhub.com/",
+    "infogion_profile_url": "https://infogion.com/companies/devexhub-com-f95bbbf7edf7/"
   },
   {
     "company_name": "Deviniti",
@@ -1054,6 +1967,20 @@
     "infogion_profile_url": "https://infogion.com/companies/dianapps/"
   },
   {
+    "company_name": "dida",
+    "country": "Germany",
+    "industries": [
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Public Sector"
+    ],
+    "capabilities": [
+      "Custom ML software"
+    ],
+    "website_url": "https://dida.do/",
+    "infogion_profile_url": "https://infogion.com/companies/dida-do-d2d31e383064/"
+  },
+  {
     "company_name": "Die AI Berater",
     "country": "Germany",
     "industries": [
@@ -1070,6 +1997,75 @@
     "infogion_profile_url": "https://infogion.com/companies/die-ai-berater/"
   },
   {
+    "company_name": "Digica",
+    "country": "United Kingdom",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "AI software engineering"
+    ],
+    "website_url": "https://www.digica.com/",
+    "infogion_profile_url": "https://infogion.com/companies/digica-com-62501533d2ed/"
+  },
+  {
+    "company_name": "Digital Power",
+    "country": "Netherlands",
+    "industries": [
+      "Energy",
+      "Energy & Utilities",
+      "Financial services",
+      "Insurance",
+      "Public sector"
+    ],
+    "capabilities": [
+      "AI consultancy and implementation"
+    ],
+    "website_url": "https://digital-power.com/",
+    "infogion_profile_url": "https://infogion.com/companies/digital-power-com-3ef00a352e34/"
+  },
+  {
+    "company_name": "Digital Scientists",
+    "country": "United States",
+    "industries": [
+      "Energy & Utilities",
+      "Financial Services",
+      "Healthcare",
+      "Logistics & Supply Chain"
+    ],
+    "capabilities": [
+      "Custom AI software"
+    ],
+    "website_url": "https://digitalscientists.com/",
+    "infogion_profile_url": "https://infogion.com/companies/digitalscientists-com-596bac421d5c/"
+  },
+  {
+    "company_name": "DiUS",
+    "country": "Australia",
+    "industries": [
+      "Agriculture",
+      "Energy",
+      "Energy & Utilities",
+      "Finance",
+      "Financial Services",
+      "Insurance",
+      "Media",
+      "Media & Entertainment",
+      "Mining",
+      "Retail",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "AI and ML engineering"
+    ],
+    "website_url": "https://dius.com.au/",
+    "infogion_profile_url": "https://infogion.com/companies/dius-com-au-d3a4d4f32911/"
+  },
+  {
     "company_name": "Divtechnosoft",
     "country": "India",
     "industries": [
@@ -1084,6 +2080,22 @@
     ],
     "website_url": "https://www.divtechnosoft.com",
     "infogion_profile_url": "https://infogion.com/companies/divtechnosoft/"
+  },
+  {
+    "company_name": "DLabs.AI",
+    "country": "Poland",
+    "industries": [
+      "Education",
+      "Energy & Utilities",
+      "Financial Services",
+      "Healthcare",
+      "Media & Entertainment"
+    ],
+    "capabilities": [
+      "AI engineering"
+    ],
+    "website_url": "https://dlabs.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/dlabs-ai-a3b352b150fa/"
   },
   {
     "company_name": "DOOR3",
@@ -1153,6 +2165,60 @@
     "infogion_profile_url": "https://infogion.com/companies/edvantis/"
   },
   {
+    "company_name": "EGHED",
+    "country": "Sweden",
+    "industries": [
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Industrial AI"
+    ],
+    "website_url": "https://eghed.se/",
+    "infogion_profile_url": "https://infogion.com/companies/eghed-se-42c290a9c9f8/"
+  },
+  {
+    "company_name": "eGrove Systems",
+    "country": "United States",
+    "industries": [
+      "Education",
+      "Healthcare",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Conversational AI"
+    ],
+    "website_url": "https://www.egrovesys.com/",
+    "infogion_profile_url": "https://infogion.com/companies/egrovesys-com-8f8639ec6d30/"
+  },
+  {
+    "company_name": "EIS",
+    "country": "Singapore",
+    "industries": [
+      "Technology & Software",
+      "Telecommunications"
+    ],
+    "capabilities": [
+      "Enterprise AI engineering"
+    ],
+    "website_url": "https://eis.sg/",
+    "infogion_profile_url": "https://infogion.com/companies/eis-sg-e355b3827bab/"
+  },
+  {
+    "company_name": "Ekimetrics",
+    "country": "France",
+    "industries": [
+      "Consumer goods",
+      "Marketing",
+      "Retail",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Enterprise decision AI"
+    ],
+    "website_url": "https://ekimetrics.com/",
+    "infogion_profile_url": "https://infogion.com/companies/ekimetrics-com-5945a709874b/"
+  },
+  {
     "company_name": "Elevate Code",
     "country": "United States",
     "industries": [
@@ -1166,6 +2232,46 @@
     ],
     "website_url": "https://elevatecode.io",
     "infogion_profile_url": "https://infogion.com/companies/elevate-code/"
+  },
+  {
+    "company_name": "Elsewhen",
+    "country": "United Kingdom",
+    "industries": [
+      "Financial services",
+      "Healthcare",
+      "Hospitality",
+      "Public sector",
+      "Travel"
+    ],
+    "capabilities": [
+      "Applied AI consultancy"
+    ],
+    "website_url": "https://elsewhen.com/",
+    "infogion_profile_url": "https://infogion.com/companies/elsewhen-com-4646935b4b2a/"
+  },
+  {
+    "company_name": "elunic",
+    "country": "Germany",
+    "industries": [
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "AI engineering"
+    ],
+    "website_url": "https://www.elunic.com/en/",
+    "infogion_profile_url": "https://infogion.com/companies/elunic-com-787173f24c82/"
+  },
+  {
+    "company_name": "Eminence Internet Technology",
+    "country": "India",
+    "industries": [
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "AI solutions development"
+    ],
+    "website_url": "https://eminencetechnology.com/",
+    "infogion_profile_url": "https://infogion.com/companies/eminencetechnology-com-7166d6e53127/"
   },
   {
     "company_name": "Empat",
@@ -1200,6 +2306,21 @@
     ],
     "website_url": "https://enqcode.com",
     "infogion_profile_url": "https://infogion.com/companies/enqcode-technologies-llp/"
+  },
+  {
+    "company_name": "Esferasoft Solutions",
+    "country": "India",
+    "industries": [
+      "Financial Services",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "AI and ML development"
+    ],
+    "website_url": "https://www.esferasoft.com/",
+    "infogion_profile_url": "https://infogion.com/companies/esferasoft-com-2f5c625eddb0/"
   },
   {
     "company_name": "eSparkBiz",
@@ -1254,6 +2375,22 @@
     "infogion_profile_url": "https://infogion.com/companies/evolvv-ai/"
   },
   {
+    "company_name": "Explorai",
+    "country": "Canada",
+    "industries": [
+      "Energy & Utilities",
+      "Healthcare",
+      "Legal & Professional Services",
+      "Manufacturing",
+      "Real Estate & Construction"
+    ],
+    "capabilities": [
+      "AI implementation"
+    ],
+    "website_url": "https://www.explor.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/explor-ai-fabe9b681103/"
+  },
+  {
     "company_name": "Facet Interactive",
     "country": "United States",
     "industries": [
@@ -1269,6 +2406,49 @@
     ],
     "website_url": "https://facetinteractive.com",
     "infogion_profile_url": "https://infogion.com/companies/facet-interactive/"
+  },
+  {
+    "company_name": "Faktion",
+    "country": "Belgium",
+    "industries": [
+      "Financial Services",
+      "Food processing",
+      "HR services",
+      "Insurance",
+      "Technology & Software",
+      "Telecommunications"
+    ],
+    "capabilities": [
+      "Custom AI engineering"
+    ],
+    "website_url": "https://faktion.com/",
+    "infogion_profile_url": "https://infogion.com/companies/faktion-com-a9d7e85b9bc8/"
+  },
+  {
+    "company_name": "Farpoint Technologies",
+    "country": "Canada",
+    "industries": [
+      "Energy & Utilities",
+      "Public Sector"
+    ],
+    "capabilities": [
+      "Applied AI implementation"
+    ],
+    "website_url": "https://www.farpointhq.com/",
+    "infogion_profile_url": "https://infogion.com/companies/farpointhq-com-59198520f021/"
+  },
+  {
+    "company_name": "Fast Data Science",
+    "country": "United Kingdom",
+    "industries": [
+      "Healthcare",
+      "Legal & Professional Services"
+    ],
+    "capabilities": [
+      "NLP consulting"
+    ],
+    "website_url": "https://fastdatascience.com/",
+    "infogion_profile_url": "https://infogion.com/companies/fastdatascience-com-eb8685168582/"
   },
   {
     "company_name": "Fifty One Degrees",
@@ -1290,6 +2470,18 @@
     "infogion_profile_url": "https://infogion.com/companies/fifty-one-degrees/"
   },
   {
+    "company_name": "FiftyFive Technologies",
+    "country": "India",
+    "industries": [
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "AI analytics solutions"
+    ],
+    "website_url": "https://www.fiftyfivetech.io/",
+    "infogion_profile_url": "https://infogion.com/companies/fiftyfivetech-io-bbdb50873aad/"
+  },
+  {
     "company_name": "Fliweel.tech",
     "country": "United Kingdom",
     "industries": [
@@ -1303,6 +2495,20 @@
     ],
     "website_url": "https://fliweel.tech",
     "infogion_profile_url": "https://infogion.com/companies/fliweel-tech/"
+  },
+  {
+    "company_name": "Forma Pro",
+    "country": "Estonia",
+    "industries": [
+      "Education",
+      "Financial Services",
+      "Logistics & Supply Chain"
+    ],
+    "capabilities": [
+      "Applied AI for fintech"
+    ],
+    "website_url": "https://forma-pro.com/",
+    "infogion_profile_url": "https://infogion.com/companies/forma-pro-com-e4f7dffef040/"
   },
   {
     "company_name": "Foundrex",
@@ -1380,6 +2586,16 @@
     "infogion_profile_url": "https://infogion.com/companies/fullestop/"
   },
   {
+    "company_name": "Fuzzy Labs",
+    "country": "United Kingdom",
+    "industries": [],
+    "capabilities": [
+      "MLOps"
+    ],
+    "website_url": "https://www.fuzzylabs.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/fuzzylabs-ai-08f84778f527/"
+  },
+  {
     "company_name": "gamgi.ai",
     "country": "United States",
     "industries": [
@@ -1417,6 +2633,19 @@
     ],
     "website_url": "https://geekyants.com",
     "infogion_profile_url": "https://infogion.com/companies/geekyants/"
+  },
+  {
+    "company_name": "GenAI Labs",
+    "country": "United States",
+    "industries": [
+      "Energy & Utilities",
+      "Healthcare"
+    ],
+    "capabilities": [
+      "AI consulting and development"
+    ],
+    "website_url": "https://genailabs.io/",
+    "infogion_profile_url": "https://infogion.com/companies/genailabs-io-0bf5723aea7a/"
   },
   {
     "company_name": "Glluz Tech AI",
@@ -1484,6 +2713,20 @@
     "infogion_profile_url": "https://infogion.com/companies/gravit-e-technologies/"
   },
   {
+    "company_name": "GroupBWT",
+    "country": "Ukraine",
+    "industries": [
+      "Financial Services",
+      "Manufacturing",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Enterprise AI implementation"
+    ],
+    "website_url": "https://groupbwt.com/",
+    "infogion_profile_url": "https://infogion.com/companies/groupbwt-com-90f896118bdd/"
+  },
+  {
     "company_name": "HangingPanda PVT LTD",
     "country": "United States",
     "industries": [
@@ -1497,6 +2740,23 @@
     ],
     "website_url": "https://hangingpanda.com",
     "infogion_profile_url": "https://infogion.com/companies/hangingpanda-pvt-ltd/"
+  },
+  {
+    "company_name": "HarrisonAIX",
+    "country": "Canada",
+    "industries": [
+      "Education",
+      "Energy & Utilities",
+      "Financial Services",
+      "Healthcare",
+      "Legal & Professional Services",
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "GenAI"
+    ],
+    "website_url": "https://harrisonaix.com/",
+    "infogion_profile_url": "https://infogion.com/companies/harrisonaix-com-8490a2a0613c/"
   },
   {
     "company_name": "HatchWorks AI",
@@ -1524,6 +2784,27 @@
     "infogion_profile_url": "https://infogion.com/companies/heed-ai-solutions/"
   },
   {
+    "company_name": "HestaBit",
+    "country": "United States",
+    "industries": [
+      "Education",
+      "Finance",
+      "Financial Services",
+      "Government",
+      "Healthcare",
+      "Manufacturing",
+      "Public Sector",
+      "Retail",
+      "Retail & E-commerce",
+      "Security"
+    ],
+    "capabilities": [
+      "AI application development"
+    ],
+    "website_url": "https://www.hestabit.com/",
+    "infogion_profile_url": "https://infogion.com/companies/hestabit-com-d4817e2dbfe3/"
+  },
+  {
     "company_name": "Hiflylabs",
     "country": "Hungary",
     "industries": [
@@ -1538,6 +2819,60 @@
     ],
     "website_url": "https://hiflylabs.com",
     "infogion_profile_url": "https://infogion.com/companies/hiflylabs/"
+  },
+  {
+    "company_name": "Hologram",
+    "country": "Canada",
+    "industries": [
+      "Financial Services",
+      "Media & Entertainment"
+    ],
+    "capabilities": [
+      "Agentic AI"
+    ],
+    "website_url": "https://hologram.ca/",
+    "infogion_profile_url": "https://infogion.com/companies/hologram-ca-ab39ce84c3b2/"
+  },
+  {
+    "company_name": "Hrudai",
+    "country": "Canada",
+    "industries": [
+      "Healthcare",
+      "Manufacturing",
+      "Retail & e-commerce"
+    ],
+    "capabilities": [
+      "AI agents"
+    ],
+    "website_url": "https://hrud.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/hrud-ai-bad21eba50e7/"
+  },
+  {
+    "company_name": "Hubino",
+    "country": "United States",
+    "industries": [
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Applied AI and data science"
+    ],
+    "website_url": "https://hubino.com/",
+    "infogion_profile_url": "https://infogion.com/companies/hubino-com-947e4f906c20/"
+  },
+  {
+    "company_name": "i12ai",
+    "country": "Singapore",
+    "industries": [
+      "Healthcare",
+      "Hospitality",
+      "Retail",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Custom AI agents"
+    ],
+    "website_url": "https://i12ai.com/",
+    "infogion_profile_url": "https://infogion.com/companies/i12ai-com-363d697875f5/"
   },
   {
     "company_name": "Idea Box",
@@ -1606,6 +2941,20 @@
     "infogion_profile_url": "https://infogion.com/companies/imaginary-cloud/"
   },
   {
+    "company_name": "Imobisoft",
+    "country": "United Kingdom",
+    "industries": [
+      "Energy & Utilities",
+      "Healthcare",
+      "Media & Entertainment"
+    ],
+    "capabilities": [
+      "AI consulting and development"
+    ],
+    "website_url": "https://imobisoft.co.uk/",
+    "infogion_profile_url": "https://infogion.com/companies/imobisoft-co-uk-2fb5d0204b4b/"
+  },
+  {
     "company_name": "Impressit",
     "country": "United Kingdom",
     "industries": [
@@ -1637,6 +2986,53 @@
     "infogion_profile_url": "https://infogion.com/companies/incode-group/"
   },
   {
+    "company_name": "Incora",
+    "country": "United States",
+    "industries": [
+      "Education",
+      "Energy & Utilities",
+      "Financial Services",
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Real Estate & Construction"
+    ],
+    "capabilities": [
+      "AI agent development"
+    ],
+    "website_url": "https://incora.software/",
+    "infogion_profile_url": "https://infogion.com/companies/incora-software-ee5c3449d4aa/"
+  },
+  {
+    "company_name": "InData Labs",
+    "country": "Cyprus",
+    "industries": [
+      "Agriculture",
+      "Automotive",
+      "Customer service",
+      "Education",
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Custom AI and machine learning"
+    ],
+    "website_url": "https://indatalabs.com/",
+    "infogion_profile_url": "https://infogion.com/companies/indatalabs-com-62205fd273ed/"
+  },
+  {
+    "company_name": "Indeema",
+    "country": "United States",
+    "industries": [
+      "Logistics & Supply Chain",
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "AI for IoT"
+    ],
+    "website_url": "https://indeema.com/",
+    "infogion_profile_url": "https://infogion.com/companies/indeema-com-d1e7713be7f6/"
+  },
+  {
     "company_name": "Indexnine Technologies",
     "country": "India",
     "industries": [
@@ -1651,6 +3047,37 @@
     ],
     "website_url": "https://indexnine.com",
     "infogion_profile_url": "https://infogion.com/companies/indexnine-technologies/"
+  },
+  {
+    "company_name": "Indext Data Lab",
+    "country": "Serbia",
+    "industries": [
+      "Financial Services",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "AI and data engineering"
+    ],
+    "website_url": "https://indext.io/",
+    "infogion_profile_url": "https://infogion.com/companies/indext-io-0bdcb2c8ecc1/"
+  },
+  {
+    "company_name": "Indicium AI",
+    "country": "United States",
+    "industries": [
+      "Energy",
+      "Energy & Utilities",
+      "Financial services",
+      "Healthcare",
+      "Manufacturing",
+      "Retail",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Data and AI engineering"
+    ],
+    "website_url": "https://indicium.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/indicium-ai-cc819e62d9b7/"
   },
   {
     "company_name": "Infinitetechai",
@@ -1777,6 +3204,51 @@
     "infogion_profile_url": "https://infogion.com/companies/interactivated-solutions/"
   },
   {
+    "company_name": "Intetics",
+    "country": "United States",
+    "industries": [
+      "High-tech and software platforms",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "AI and ML solutions"
+    ],
+    "website_url": "https://intetics.com/",
+    "infogion_profile_url": "https://infogion.com/companies/intetics-com-02c0cea36cba/"
+  },
+  {
+    "company_name": "Intuz",
+    "country": "United States",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Custom AI development"
+    ],
+    "website_url": "https://www.intuz.com/",
+    "infogion_profile_url": "https://infogion.com/companies/intuz-com-a4342c07c2ac/"
+  },
+  {
+    "company_name": "It-Jim",
+    "country": "United States",
+    "industries": [
+      "Education",
+      "Healthcare",
+      "Manufacturing",
+      "Real Estate & Construction",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Computer vision development"
+    ],
+    "website_url": "https://www.it-jim.com/",
+    "infogion_profile_url": "https://infogion.com/companies/it-jim-com-d0dc7a698492/"
+  },
+  {
     "company_name": "iTechnolabs",
     "country": "Canada",
     "industries": [
@@ -1793,6 +3265,23 @@
     ],
     "website_url": "https://itechnolabs.ca",
     "infogion_profile_url": "https://infogion.com/companies/itechnolabs/"
+  },
+  {
+    "company_name": "Jelvix",
+    "country": "Estonia",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Real Estate & Construction",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "AI development"
+    ],
+    "website_url": "https://jelvix.com/",
+    "infogion_profile_url": "https://infogion.com/companies/jelvix-com-fd29846d68e8/"
   },
   {
     "company_name": "JPLoft",
@@ -1813,6 +3302,18 @@
     "infogion_profile_url": "https://infogion.com/companies/jploft/"
   },
   {
+    "company_name": "Jumping Rivers",
+    "country": "United Kingdom",
+    "industries": [
+      "Public Sector"
+    ],
+    "capabilities": [
+      "ML engineering"
+    ],
+    "website_url": "https://jumpingrivers.com/",
+    "infogion_profile_url": "https://infogion.com/companies/jumpingrivers-com-c542e8887cae/"
+  },
+  {
     "company_name": "Jurysoft Global Pvt Ltd",
     "country": "India",
     "industries": [
@@ -1826,6 +3327,20 @@
     ],
     "website_url": "https://jurysoft.com",
     "infogion_profile_url": "https://infogion.com/companies/jurysoft-global-pvt-ltd/"
+  },
+  {
+    "company_name": "Kaizar",
+    "country": "Belgium",
+    "industries": [
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Agentic AI"
+    ],
+    "website_url": "https://kaizar.be/",
+    "infogion_profile_url": "https://infogion.com/companies/kaizar-be-b7d5543b6b85/"
   },
   {
     "company_name": "KAOPIZ",
@@ -1862,6 +3377,22 @@
     "infogion_profile_url": "https://infogion.com/companies/kaxo-technologies/"
   },
   {
+    "company_name": "Kelriva AI",
+    "country": "United Kingdom",
+    "industries": [
+      "Coaching",
+      "ESG",
+      "Financial services",
+      "Legal & Professional Services",
+      "Professional services"
+    ],
+    "capabilities": [
+      "Intelligent document processing"
+    ],
+    "website_url": "https://kelriva.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/kelriva-ai-624fa00bfa6e/"
+  },
+  {
     "company_name": "Kemeny Studio",
     "country": "Mexico",
     "industries": [
@@ -1893,6 +3424,24 @@
     ],
     "website_url": "https://keymakr.com",
     "infogion_profile_url": "https://infogion.com/companies/keymakr-data-labeling/"
+  },
+  {
+    "company_name": "KI performance",
+    "country": "Germany",
+    "industries": [
+      "Energy & Utilities",
+      "Financial Services",
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Retail & E-commerce",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "Enterprise AI transformation"
+    ],
+    "website_url": "https://ki-performance.com/",
+    "infogion_profile_url": "https://infogion.com/companies/ki-performance-com-3a87357485a9/"
   },
   {
     "company_name": "KITRUM",
@@ -1942,6 +3491,22 @@
     ],
     "website_url": "https://www.konstantinfo.com",
     "infogion_profile_url": "https://infogion.com/companies/konstant-infosolutions/"
+  },
+  {
+    "company_name": "Kortical",
+    "country": "United Kingdom",
+    "industries": [
+      "Banking",
+      "Financial Services",
+      "Healthcare",
+      "Retail",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "ML automation and AI platform"
+    ],
+    "website_url": "https://kortical.com/",
+    "infogion_profile_url": "https://infogion.com/companies/kortical-com-32e27faf6aa6/"
   },
   {
     "company_name": "Krazimo",
@@ -2014,6 +3579,22 @@
     "infogion_profile_url": "https://infogion.com/companies/langate-software/"
   },
   {
+    "company_name": "Latitude AI Consulting",
+    "country": "Netherlands",
+    "industries": [
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Media & Entertainment",
+      "Real Estate & Construction",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "AI consulting"
+    ],
+    "website_url": "https://latitudeconsulting.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/latitudeconsulting-ai-a3eebd9241d5/"
+  },
+  {
     "company_name": "LaunchPad Lab",
     "country": "United States",
     "industries": [
@@ -2063,6 +3644,18 @@
     "infogion_profile_url": "https://infogion.com/companies/leftshift-one/"
   },
   {
+    "company_name": "Lemay.ai",
+    "country": "Canada",
+    "industries": [
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Applied ML"
+    ],
+    "website_url": "https://lemay.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/lemay-ai-7382dfa67824/"
+  },
+  {
     "company_name": "Leobit",
     "country": "Ukraine",
     "industries": [
@@ -2100,6 +3693,20 @@
     "infogion_profile_url": "https://infogion.com/companies/lexis-solutions/"
   },
   {
+    "company_name": "Light IT Global",
+    "country": "United Kingdom",
+    "industries": [
+      "Education",
+      "Financial Services",
+      "Healthcare"
+    ],
+    "capabilities": [
+      "AI and ML development"
+    ],
+    "website_url": "https://light-it.net/",
+    "infogion_profile_url": "https://infogion.com/companies/light-it-net-3c942147549c/"
+  },
+  {
     "company_name": "Lionwood.software",
     "country": "Ukraine",
     "industries": [
@@ -2115,6 +3722,23 @@
     ],
     "website_url": "https://lionwood.software",
     "infogion_profile_url": "https://infogion.com/companies/lionwood-software/"
+  },
+  {
+    "company_name": "Loka",
+    "country": "United States",
+    "industries": [
+      "Finance",
+      "Financial Services",
+      "Healthcare",
+      "Hospitality",
+      "HR",
+      "Life sciences"
+    ],
+    "capabilities": [
+      "Production AI engineering"
+    ],
+    "website_url": "https://www.loka.com/",
+    "infogion_profile_url": "https://infogion.com/companies/loka-com-2c79f527380a/"
   },
   {
     "company_name": "LOLML GmbH",
@@ -2183,6 +3807,53 @@
     "infogion_profile_url": "https://infogion.com/companies/makeintellix-ai/"
   },
   {
+    "company_name": "Managed Code",
+    "country": "France",
+    "industries": [
+      "Legal & Professional Services"
+    ],
+    "capabilities": [
+      "AI product engineering"
+    ],
+    "website_url": "https://managed-code.com/",
+    "infogion_profile_url": "https://infogion.com/companies/managed-code-com-05b7456e40a0/"
+  },
+  {
+    "company_name": "Mantel",
+    "country": "Australia",
+    "industries": [
+      "Banking",
+      "Energy",
+      "Energy & Utilities",
+      "Financial Services",
+      "Government",
+      "Healthcare",
+      "Insurance",
+      "Media",
+      "Media & Entertainment",
+      "Public Sector",
+      "Retail",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Enterprise AI integration"
+    ],
+    "website_url": "https://mantelgroup.com.au/",
+    "infogion_profile_url": "https://infogion.com/companies/mantelgroup-com-au-978b84dab0ee/"
+  },
+  {
+    "company_name": "Marionete",
+    "country": "United Kingdom",
+    "industries": [
+      "Financial Services"
+    ],
+    "capabilities": [
+      "AI engineering"
+    ],
+    "website_url": "https://marionete.co.uk/",
+    "infogion_profile_url": "https://infogion.com/companies/marionete-co-uk-68cbac308c88/"
+  },
+  {
     "company_name": "Markovate",
     "country": "Canada",
     "industries": [
@@ -2195,6 +3866,20 @@
     ],
     "website_url": "https://markovate.com/",
     "infogion_profile_url": "https://infogion.com/companies/markovate-com-4e47e2ea9ac0/"
+  },
+  {
+    "company_name": "Maruti Techlabs",
+    "country": "India",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Legal & Professional Services"
+    ],
+    "capabilities": [
+      "AI development"
+    ],
+    "website_url": "https://marutitech.com/",
+    "infogion_profile_url": "https://infogion.com/companies/marutitech-com-a1943ecf24e8/"
   },
   {
     "company_name": "Marvik",
@@ -2218,6 +3903,46 @@
     "infogion_profile_url": "https://infogion.com/companies/marvik/"
   },
   {
+    "company_name": "Massive Insights",
+    "country": "Canada",
+    "industries": [],
+    "capabilities": [
+      "Data and AI consulting"
+    ],
+    "website_url": "https://www.massiveinsights.com/",
+    "infogion_profile_url": "https://infogion.com/companies/massiveinsights-com-a0702e9c3736/"
+  },
+  {
+    "company_name": "Meduzzen",
+    "country": "Ukraine",
+    "industries": [
+      "Education",
+      "Financial Services",
+      "Healthcare"
+    ],
+    "capabilities": [
+      "AI agents and automation"
+    ],
+    "website_url": "https://meduzzen.com/",
+    "infogion_profile_url": "https://infogion.com/companies/meduzzen-com-d0b3d23ea800/"
+  },
+  {
+    "company_name": "Merantix Momentum",
+    "country": "Germany",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Public Sector"
+    ],
+    "capabilities": [
+      "Custom AI engineering"
+    ],
+    "website_url": "https://www.merantix-momentum.com/",
+    "infogion_profile_url": "https://infogion.com/companies/merantix-momentum-com-d162909e449c/"
+  },
+  {
     "company_name": "Merixstudio",
     "country": "Poland",
     "industries": [
@@ -2233,6 +3958,20 @@
     ],
     "website_url": "https://www.merixstudio.com",
     "infogion_profile_url": "https://infogion.com/companies/merixstudio/"
+  },
+  {
+    "company_name": "MIM Solutions",
+    "country": "Poland",
+    "industries": [
+      "Healthcare",
+      "Public Sector",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Applied ML"
+    ],
+    "website_url": "https://mim.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/mim-ai-318a89b01d3f/"
   },
   {
     "company_name": "Mind Studios",
@@ -2251,6 +3990,18 @@
     ],
     "website_url": "https://themindstudios.com",
     "infogion_profile_url": "https://infogion.com/companies/mind-studios/"
+  },
+  {
+    "company_name": "MindCraft.ai",
+    "country": "Poland",
+    "industries": [
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "ML engineering"
+    ],
+    "website_url": "https://mindcraft.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/mindcraft-ai-4b60cb349180/"
   },
   {
     "company_name": "Mindtech Apps",
@@ -2292,6 +4043,40 @@
     "infogion_profile_url": "https://infogion.com/companies/mindtitan/"
   },
   {
+    "company_name": "Miquido",
+    "country": "Poland",
+    "industries": [
+      "Financial services",
+      "Sports"
+    ],
+    "capabilities": [
+      "Custom AI engineering"
+    ],
+    "website_url": "https://www.miquido.com/",
+    "infogion_profile_url": "https://infogion.com/companies/miquido-com-83f256c0c6ca/"
+  },
+  {
+    "company_name": "ML6",
+    "country": "Belgium",
+    "industries": [
+      "Energy",
+      "Energy & Utilities",
+      "Financial services",
+      "Government",
+      "Manufacturing",
+      "Media",
+      "Media & Entertainment",
+      "Public Sector",
+      "Retail",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Enterprise AI engineering"
+    ],
+    "website_url": "https://ml6.eu/",
+    "infogion_profile_url": "https://infogion.com/companies/ml6-eu-4ac84b936863/"
+  },
+  {
     "company_name": "Mobcoder",
     "country": "United States",
     "industries": [
@@ -2307,6 +4092,19 @@
     ],
     "website_url": "https://mobcoder.com",
     "infogion_profile_url": "https://infogion.com/companies/mobcoder/"
+  },
+  {
+    "company_name": "MobiDev",
+    "country": "United States",
+    "industries": [
+      "Healthcare",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "AI software development"
+    ],
+    "website_url": "https://mobidev.biz/",
+    "infogion_profile_url": "https://infogion.com/companies/mobidev-biz-6e1f2974765e/"
   },
   {
     "company_name": "mobitouch",
@@ -2325,6 +4123,46 @@
     "infogion_profile_url": "https://infogion.com/companies/mobitouch/"
   },
   {
+    "company_name": "Modulai",
+    "country": "Sweden",
+    "industries": [
+      "Healthcare"
+    ],
+    "capabilities": [
+      "ML engineering"
+    ],
+    "website_url": "https://modulai.io/",
+    "infogion_profile_url": "https://infogion.com/companies/modulai-io-96617c69dd7a/"
+  },
+  {
+    "company_name": "Motion Delta",
+    "country": "Netherlands",
+    "industries": [],
+    "capabilities": [
+      "Agentic AI"
+    ],
+    "website_url": "https://motiondelta.com/",
+    "infogion_profile_url": "https://infogion.com/companies/motiondelta-com-9aad032ecce5/"
+  },
+  {
+    "company_name": "Moweb Technologies",
+    "country": "India",
+    "industries": [
+      "Education",
+      "Financial Services",
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Real Estate & Construction",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "AI-powered software development"
+    ],
+    "website_url": "https://www.moweb.com/",
+    "infogion_profile_url": "https://infogion.com/companies/moweb-com-ea00be4c5d76/"
+  },
+  {
     "company_name": "Muttdata",
     "country": "Argentina",
     "industries": [
@@ -2341,6 +4179,31 @@
     ],
     "website_url": "https://www.muttdata.ai",
     "infogion_profile_url": "https://infogion.com/companies/muttdata/"
+  },
+  {
+    "company_name": "N-iX",
+    "country": "Malta",
+    "industries": [
+      "Technology & Software",
+      "Telecommunications"
+    ],
+    "capabilities": [
+      "AI and ML engineering"
+    ],
+    "website_url": "https://n-ix.com/",
+    "infogion_profile_url": "https://infogion.com/companies/n-ix-com-99e11d020fde/"
+  },
+  {
+    "company_name": "Nebuli",
+    "country": "United Kingdom",
+    "industries": [
+      "Education"
+    ],
+    "capabilities": [
+      "Private AI systems"
+    ],
+    "website_url": "https://nebuli.com/",
+    "infogion_profile_url": "https://infogion.com/companies/nebuli-com-06384ae82ec0/"
   },
   {
     "company_name": "Neo Vision",
@@ -2392,6 +4255,74 @@
     "infogion_profile_url": "https://infogion.com/companies/neoteric/"
   },
   {
+    "company_name": "Neurons Lab",
+    "country": "United Kingdom",
+    "industries": [
+      "Financial services",
+      "Media",
+      "Media & Entertainment",
+      "Public sector",
+      "Technology & Software",
+      "Telecom"
+    ],
+    "capabilities": [
+      "Agentic AI consulting"
+    ],
+    "website_url": "https://neurons-lab.com/",
+    "infogion_profile_url": "https://infogion.com/companies/neurons-lab-com-b3bc8dac4cdf/"
+  },
+  {
+    "company_name": "Neurospace",
+    "country": "Denmark",
+    "industries": [
+      "Energy & Utilities",
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Industrial AI"
+    ],
+    "website_url": "https://neurospace.io/",
+    "infogion_profile_url": "https://infogion.com/companies/neurospace-io-b78463a5de84/"
+  },
+  {
+    "company_name": "New Gradient",
+    "country": "United Kingdom",
+    "industries": [
+      "Real Estate & Construction"
+    ],
+    "capabilities": [
+      "GenAI"
+    ],
+    "website_url": "https://newgradient.com/",
+    "infogion_profile_url": "https://infogion.com/companies/newgradient-com-776166f029dc/"
+  },
+  {
+    "company_name": "NexaQuanta",
+    "country": "United Kingdom",
+    "industries": [
+      "Financial Services"
+    ],
+    "capabilities": [
+      "Agentic AI"
+    ],
+    "website_url": "https://nexaquanta.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/nexaquanta-ai-b69431f8f5e2/"
+  },
+  {
+    "company_name": "NILG.AI",
+    "country": "Portugal",
+    "industries": [
+      "Education",
+      "Healthcare",
+      "Logistics & Supply Chain"
+    ],
+    "capabilities": [
+      "Custom AI development"
+    ],
+    "website_url": "https://nilg.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/nilg-ai-4542e2ede539/"
+  },
+  {
     "company_name": "NineTwoThree AI Studio",
     "country": "United States",
     "industries": [
@@ -2428,6 +4359,18 @@
     ],
     "website_url": "https://noctuai.com",
     "infogion_profile_url": "https://infogion.com/companies/noctuai/"
+  },
+  {
+    "company_name": "NordAxon",
+    "country": "Sweden",
+    "industries": [
+      "Logistics & Supply Chain"
+    ],
+    "capabilities": [
+      "Applied ML"
+    ],
+    "website_url": "https://nordaxon.com/",
+    "infogion_profile_url": "https://infogion.com/companies/nordaxon-com-fc063df183bb/"
   },
   {
     "company_name": "Norrin",
@@ -2558,6 +4501,20 @@
     "infogion_profile_url": "https://infogion.com/companies/omnicode-ai/"
   },
   {
+    "company_name": "OnGraph",
+    "country": "United States",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "AI development"
+    ],
+    "website_url": "https://www.ongraph.com/",
+    "infogion_profile_url": "https://infogion.com/companies/ongraph-com-902c260c73ff/"
+  },
+  {
     "company_name": "Onix-Systems",
     "country": "Ukraine",
     "industries": [
@@ -2573,6 +4530,18 @@
     ],
     "website_url": "https://onix-systems.com",
     "infogion_profile_url": "https://infogion.com/companies/onix-systems/"
+  },
+  {
+    "company_name": "Opinosis Analytics",
+    "country": "United States",
+    "industries": [
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "NLP"
+    ],
+    "website_url": "https://opinosis-analytics.com/",
+    "infogion_profile_url": "https://infogion.com/companies/opinosis-analytics-com-8cb92471385d/"
   },
   {
     "company_name": "Orases",
@@ -2607,6 +4576,21 @@
     ],
     "website_url": "https://orvxai.com",
     "infogion_profile_url": "https://infogion.com/companies/orvx-ai/"
+  },
+  {
+    "company_name": "Osedea",
+    "country": "Canada",
+    "industries": [
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Real Estate & Construction"
+    ],
+    "capabilities": [
+      "AI software development"
+    ],
+    "website_url": "https://www.osedea.com/",
+    "infogion_profile_url": "https://infogion.com/companies/osedea-com-1e0ebece0c95/"
   },
   {
     "company_name": "OTAKOYI",
@@ -2645,6 +4629,77 @@
     ],
     "website_url": "https://www.pacewisdom.com",
     "infogion_profile_url": "https://infogion.com/companies/pace-wisdom-solutions/"
+  },
+  {
+    "company_name": "Pexon Consulting",
+    "country": "Germany",
+    "industries": [
+      "Energy & Utilities",
+      "Financial Services",
+      "Manufacturing",
+      "Public Sector"
+    ],
+    "capabilities": [
+      "AI strategy and engineering"
+    ],
+    "website_url": "https://pexon-consulting.de/",
+    "infogion_profile_url": "https://infogion.com/companies/pexon-consulting-de-bb24be8a4c17/"
+  },
+  {
+    "company_name": "Pfactorial Technologies",
+    "country": "India",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Legal & Professional Services",
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Custom AI and machine learning"
+    ],
+    "website_url": "https://pfactorial.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/pfactorial-ai-0762f73ada15/"
+  },
+  {
+    "company_name": "PGAGI Consultancy",
+    "country": "India",
+    "industries": [],
+    "capabilities": [
+      "Private enterprise AI"
+    ],
+    "website_url": "https://www.pgagi.in/",
+    "infogion_profile_url": "https://infogion.com/companies/pgagi-in-12a4b3043aec/"
+  },
+  {
+    "company_name": "phData",
+    "country": "United States",
+    "industries": [
+      "CPG",
+      "Financial services",
+      "Healthcare",
+      "Manufacturing",
+      "Restaurants",
+      "Retail",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Enterprise data and AI engineering"
+    ],
+    "website_url": "https://phdata.io/",
+    "infogion_profile_url": "https://infogion.com/companies/phdata-io-4aee7d5fae99/"
+  },
+  {
+    "company_name": "Pipple",
+    "country": "Netherlands",
+    "industries": [
+      "Logistics & Supply Chain",
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Applied ML"
+    ],
+    "website_url": "https://pipple.nl/",
+    "infogion_profile_url": "https://infogion.com/companies/pipple-nl-a809553ee780/"
   },
   {
     "company_name": "Plavno",
@@ -2699,6 +4754,18 @@
     ],
     "website_url": "https://www.pragnakalp.com/",
     "infogion_profile_url": "https://infogion.com/companies/pragnakalp-com-226706b8b872/"
+  },
+  {
+    "company_name": "Prakash Software Solutions",
+    "country": "India",
+    "industries": [
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Enterprise AI development"
+    ],
+    "website_url": "https://prakashinfotech.com/",
+    "infogion_profile_url": "https://infogion.com/companies/prakashinfotech-com-cab2cbab1fc6/"
   },
   {
     "company_name": "Pravaah Consulting",
@@ -2783,6 +4850,39 @@
     "infogion_profile_url": "https://infogion.com/companies/profinit/"
   },
   {
+    "company_name": "Provectus",
+    "country": "United States",
+    "industries": [
+      "Biotech",
+      "Entertainment",
+      "Financial Services",
+      "Insurance",
+      "Logistics & Supply Chain",
+      "Media",
+      "Media & Entertainment",
+      "Supply chain"
+    ],
+    "capabilities": [
+      "Production AI engineering"
+    ],
+    "website_url": "https://provectus.com/",
+    "infogion_profile_url": "https://infogion.com/companies/provectus-com-4d0b039ec008/"
+  },
+  {
+    "company_name": "Pulsion",
+    "country": "United Kingdom",
+    "industries": [
+      "Nonprofit",
+      "Private sector",
+      "Public sector"
+    ],
+    "capabilities": [
+      "Applied AI development"
+    ],
+    "website_url": "https://pulsion.co.uk/",
+    "infogion_profile_url": "https://infogion.com/companies/pulsion-co-uk-2f2209180a8e/"
+  },
+  {
     "company_name": "Pynest",
     "country": "Estonia",
     "industries": [
@@ -2817,6 +4917,25 @@
     ],
     "website_url": "https://qbotica.com",
     "infogion_profile_url": "https://infogion.com/companies/qbotica-inc/"
+  },
+  {
+    "company_name": "QED42",
+    "country": "India",
+    "industries": [
+      "Education",
+      "Financial Services",
+      "Healthcare",
+      "Legal & Professional Services",
+      "Manufacturing",
+      "Media & Entertainment",
+      "Real Estate & Construction",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "Enterprise AI integration"
+    ],
+    "website_url": "https://www.qed42.com/",
+    "infogion_profile_url": "https://infogion.com/companies/qed42-com-ef378c9d0328/"
   },
   {
     "company_name": "Qubika",
@@ -2925,6 +5044,52 @@
     "infogion_profile_url": "https://infogion.com/companies/red-hawk-technologies/"
   },
   {
+    "company_name": "Red Marble AI",
+    "country": "Australia",
+    "industries": [
+      "Manufacturing",
+      "Real Estate & Construction"
+    ],
+    "capabilities": [
+      "Applied ML"
+    ],
+    "website_url": "https://redmarble.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/redmarble-ai-a86501a757a7/"
+  },
+  {
+    "company_name": "Redian Software",
+    "country": "India",
+    "industries": [
+      "Financial Services"
+    ],
+    "capabilities": [
+      "Enterprise generative AI"
+    ],
+    "website_url": "https://www.rediansoftware.com/",
+    "infogion_profile_url": "https://infogion.com/companies/rediansoftware-com-c9d7cd3bef5b/"
+  },
+  {
+    "company_name": "Reluvate",
+    "country": "Singapore",
+    "industries": [
+      "Finance",
+      "Financial Services",
+      "Healthcare",
+      "Legal",
+      "Legal & Professional Services",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Public transport",
+      "Retail",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Enterprise AI automation"
+    ],
+    "website_url": "https://reluvate.com/",
+    "infogion_profile_url": "https://infogion.com/companies/reluvate-com-c2db1cf542a5/"
+  },
+  {
     "company_name": "Requestum",
     "country": "Ukraine",
     "industries": [
@@ -3007,6 +5172,20 @@
     "infogion_profile_url": "https://infogion.com/companies/rtslabs-com-a17405b2516c/"
   },
   {
+    "company_name": "RUBIX",
+    "country": "Australia",
+    "industries": [
+      "Financial services",
+      "Government",
+      "Public Sector"
+    ],
+    "capabilities": [
+      "Enterprise data and AI"
+    ],
+    "website_url": "https://rubix.com.au/",
+    "infogion_profile_url": "https://infogion.com/companies/rubix-com-au-80feb03ec728/"
+  },
+  {
     "company_name": "Rubyroid Labs",
     "country": "Poland",
     "industries": [
@@ -3021,6 +5200,18 @@
     ],
     "website_url": "https://rubyroidlabs.com",
     "infogion_profile_url": "https://infogion.com/companies/rubyroid-labs/"
+  },
+  {
+    "company_name": "S-PRO",
+    "country": "Switzerland",
+    "industries": [
+      "Financial Services"
+    ],
+    "capabilities": [
+      "AI development"
+    ],
+    "website_url": "https://s-pro.io/",
+    "infogion_profile_url": "https://infogion.com/companies/s-pro-io-a7c53544a7ae/"
   },
   {
     "company_name": "Samyotech",
@@ -3143,6 +5334,46 @@
     "infogion_profile_url": "https://infogion.com/companies/sf-ai-labs/"
   },
   {
+    "company_name": "Shelpuk AI Technology Consulting",
+    "country": "Poland",
+    "industries": [
+      "Healthcare",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "GenAI"
+    ],
+    "website_url": "https://shelpuk.com/",
+    "infogion_profile_url": "https://infogion.com/companies/shelpuk-com-fe7e471349f1/"
+  },
+  {
+    "company_name": "Signity Software Solutions",
+    "country": "India",
+    "industries": [
+      "Education",
+      "Financial Services",
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Custom AI development"
+    ],
+    "website_url": "https://www.signitysolutions.com/",
+    "infogion_profile_url": "https://infogion.com/companies/signitysolutions-com-55571abcfb8c/"
+  },
+  {
+    "company_name": "Six Feet Up",
+    "country": "United States",
+    "industries": [
+      "Technology & Software"
+    ],
+    "capabilities": [],
+    "website_url": "https://sixfeetup.com/",
+    "infogion_profile_url": "https://infogion.com/companies/sixfeetup-com-ff0319de81e1/"
+  },
+  {
     "company_name": "SmartDev",
     "country": "Singapore",
     "industries": [
@@ -3178,6 +5409,37 @@
     "infogion_profile_url": "https://infogion.com/companies/snotor/"
   },
   {
+    "company_name": "Softblues",
+    "country": "United Kingdom",
+    "industries": [
+      "Customer support",
+      "Healthcare",
+      "Logistics",
+      "Logistics & Supply Chain"
+    ],
+    "capabilities": [
+      "AI agents and process automation"
+    ],
+    "website_url": "https://softblues.io/",
+    "infogion_profile_url": "https://infogion.com/companies/softblues-io-fee3dd8d078b/"
+  },
+  {
+    "company_name": "Softermii",
+    "country": "United States",
+    "industries": [
+      "Financial Services",
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Real Estate & Construction",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Custom AI solutions"
+    ],
+    "website_url": "https://www.softermii.com/",
+    "infogion_profile_url": "https://infogion.com/companies/softermii-com-312f368aa7d1/"
+  },
+  {
     "company_name": "Softlandia",
     "country": "Finland",
     "industries": [
@@ -3191,6 +5453,20 @@
     ],
     "website_url": "https://softlandia.com",
     "infogion_profile_url": "https://infogion.com/companies/softlandia/"
+  },
+  {
+    "company_name": "Softmax Data",
+    "country": "Canada",
+    "industries": [
+      "Financial Services",
+      "Legal & Professional Services",
+      "Real Estate & Construction"
+    ],
+    "capabilities": [
+      "AI engineering"
+    ],
+    "website_url": "https://softmaxdata.com/",
+    "infogion_profile_url": "https://infogion.com/companies/softmaxdata-com-1bae5c6c3f56/"
   },
   {
     "company_name": "Solita",
@@ -3273,6 +5549,70 @@
     "infogion_profile_url": "https://infogion.com/companies/spartans-ai/"
   },
   {
+    "company_name": "SPD Technology",
+    "country": "United Kingdom",
+    "industries": [
+      "Financial Services"
+    ],
+    "capabilities": [
+      "AI solutions development"
+    ],
+    "website_url": "https://spd.tech/",
+    "infogion_profile_url": "https://infogion.com/companies/spd-tech-896debd5d7f1/"
+  },
+  {
+    "company_name": "Sphere",
+    "country": "United States",
+    "industries": [
+      "Construction",
+      "Energy",
+      "Energy & Utilities",
+      "Finance",
+      "Financial Services",
+      "Healthcare",
+      "Logistics",
+      "Logistics & Supply Chain",
+      "Real Estate & Construction",
+      "Retail",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "AI consulting and implementation"
+    ],
+    "website_url": "https://sphereinc.com/",
+    "infogion_profile_url": "https://infogion.com/companies/sphereinc-com-92b85b7564a4/"
+  },
+  {
+    "company_name": "Springs",
+    "country": "Canada",
+    "industries": [
+      "Education",
+      "Healthcare",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "AI agent development"
+    ],
+    "website_url": "https://springsapps.com/",
+    "infogion_profile_url": "https://infogion.com/companies/springsapps-com-559185df283a/"
+  },
+  {
+    "company_name": "statworx",
+    "country": "Germany",
+    "industries": [
+      "Energy & Utilities",
+      "Financial Services",
+      "Healthcare",
+      "Manufacturing",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Data and AI consulting"
+    ],
+    "website_url": "https://www.statworx.com/en/",
+    "infogion_profile_url": "https://infogion.com/companies/statworx-com-613d9c9aabfa/"
+  },
+  {
     "company_name": "Stemar",
     "country": "United Arab Emirates",
     "industries": [
@@ -3288,6 +5628,16 @@
     ],
     "website_url": "https://stemar.ai",
     "infogion_profile_url": "https://infogion.com/companies/stemar/"
+  },
+  {
+    "company_name": "Stepwise",
+    "country": "Poland",
+    "industries": [],
+    "capabilities": [
+      "AI engineering"
+    ],
+    "website_url": "https://stepwise.pl/",
+    "infogion_profile_url": "https://infogion.com/companies/stepwise-pl-e8005cc267d6/"
   },
   {
     "company_name": "STX Next",
@@ -3308,6 +5658,16 @@
     "infogion_profile_url": "https://infogion.com/companies/stx-next/"
   },
   {
+    "company_name": "Sunfocus Solutions",
+    "country": "India",
+    "industries": [],
+    "capabilities": [
+      "AI agent development"
+    ],
+    "website_url": "https://www.sunfocussolutions.com/",
+    "infogion_profile_url": "https://infogion.com/companies/sunfocussolutions-com-7cbcdb4513d0/"
+  },
+  {
     "company_name": "Superscript Systems Ltd",
     "country": "United States",
     "industries": [
@@ -3323,6 +5683,19 @@
     ],
     "website_url": "https://superscriptsystems.com",
     "infogion_profile_url": "https://infogion.com/companies/superscript-systems-ltd/"
+  },
+  {
+    "company_name": "Supertype",
+    "country": "Indonesia",
+    "industries": [
+      "Financial services",
+      "Public sector"
+    ],
+    "capabilities": [
+      "AI and data science consulting"
+    ],
+    "website_url": "https://supertype.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/supertype-ai-857da18c7a51/"
   },
   {
     "company_name": "Syntalith",
@@ -3448,6 +5821,23 @@
     "infogion_profile_url": "https://infogion.com/companies/techstack/"
   },
   {
+    "company_name": "Tenhaw",
+    "country": "United Kingdom",
+    "industries": [
+      "Energy & Utilities",
+      "Financial Services",
+      "Manufacturing",
+      "Media & Entertainment",
+      "Public Sector",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "AI implementation consulting"
+    ],
+    "website_url": "https://tenhaw.com/",
+    "infogion_profile_url": "https://infogion.com/companies/tenhaw-com-daa8d031fcf5/"
+  },
+  {
     "company_name": "TensorSoft AI",
     "country": "India",
     "industries": [
@@ -3554,6 +5944,36 @@
     "infogion_profile_url": "https://infogion.com/companies/thirdeye-data/"
   },
   {
+    "company_name": "ThoughtSol Infotech",
+    "country": "India",
+    "industries": [
+      "Government",
+      "Manufacturing",
+      "Public Sector",
+      "Public-sector undertakings",
+      "Retail",
+      "Retail & E-commerce",
+      "SME clients"
+    ],
+    "capabilities": [
+      "Enterprise AI implementation"
+    ],
+    "website_url": "https://thoughtsol.in/",
+    "infogion_profile_url": "https://infogion.com/companies/thoughtsol-in-5af28f9204f6/"
+  },
+  {
+    "company_name": "Todai",
+    "country": "Denmark",
+    "industries": [
+      "Legal & Professional Services"
+    ],
+    "capabilities": [
+      "AI consulting"
+    ],
+    "website_url": "https://todai.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/todai-ai-20ea3a4d4b16/"
+  },
+  {
     "company_name": "Travancore Analytics",
     "country": "United States",
     "industries": [
@@ -3625,6 +6045,16 @@
     "infogion_profile_url": "https://infogion.com/companies/tvl-tech/"
   },
   {
+    "company_name": "TwoFeetUp",
+    "country": "Netherlands",
+    "industries": [],
+    "capabilities": [
+      "Agentic AI"
+    ],
+    "website_url": "https://twofeetup.com/",
+    "infogion_profile_url": "https://infogion.com/companies/twofeetup-com-4fa40ff55c4d/"
+  },
+  {
     "company_name": "TwoHundred.ai",
     "country": "United Arab Emirates",
     "industries": [
@@ -3658,6 +6088,18 @@
     "infogion_profile_url": "https://infogion.com/companies/ultrashield-technology/"
   },
   {
+    "company_name": "Unetiq",
+    "country": "Germany",
+    "industries": [
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Applied ML"
+    ],
+    "website_url": "https://unetiq.com/",
+    "infogion_profile_url": "https://infogion.com/companies/unetiq-com-72af683b6292/"
+  },
+  {
     "company_name": "Unico Connect",
     "country": "India",
     "industries": [
@@ -3689,6 +6131,19 @@
     ],
     "website_url": "https://www.unikie.com",
     "infogion_profile_url": "https://infogion.com/companies/unikie/"
+  },
+  {
+    "company_name": "Unit8",
+    "country": "Switzerland",
+    "industries": [
+      "Chemicals",
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Data and AI consultancy"
+    ],
+    "website_url": "https://unit8.com/",
+    "infogion_profile_url": "https://infogion.com/companies/unit8-com-2aa545d99cd1/"
   },
   {
     "company_name": "Unnic AI",
@@ -3740,6 +6195,18 @@
     "infogion_profile_url": "https://infogion.com/companies/vahue/"
   },
   {
+    "company_name": "Valere",
+    "country": "United States",
+    "industries": [
+      "Financial Services"
+    ],
+    "capabilities": [
+      "AI software engineering"
+    ],
+    "website_url": "https://www.valere.io/",
+    "infogion_profile_url": "https://infogion.com/companies/valere-io-bb3c777c3404/"
+  },
+  {
     "company_name": "Valletta.Software",
     "country": "Malta",
     "industries": [
@@ -3769,6 +6236,33 @@
     ],
     "website_url": "https://vectoriumlabs.com",
     "infogion_profile_url": "https://infogion.com/companies/vectorium-labs/"
+  },
+  {
+    "company_name": "Vizio AI",
+    "country": "Turkey",
+    "industries": [
+      "Legal & Professional Services",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "AI agent development"
+    ],
+    "website_url": "https://www.vizio.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/vizio-ai-605ec8eadbcd/"
+  },
+  {
+    "company_name": "Vooban",
+    "country": "Canada",
+    "industries": [
+      "Industrial operations",
+      "Manufacturing",
+      "Nonprofit"
+    ],
+    "capabilities": [
+      "Applied AI implementation"
+    ],
+    "website_url": "https://vooban.com/en/",
+    "infogion_profile_url": "https://infogion.com/companies/vooban-com-cac1245a7629/"
   },
   {
     "company_name": "Voreli AI",
@@ -3818,6 +6312,53 @@
     "infogion_profile_url": "https://infogion.com/companies/wavect-gmbh/"
   },
   {
+    "company_name": "WeAreBrain",
+    "country": "Netherlands",
+    "industries": [
+      "Automotive",
+      "Legal & Professional Services",
+      "Manufacturing",
+      "Professional services"
+    ],
+    "capabilities": [
+      "AI-enabled software development"
+    ],
+    "website_url": "https://wearebrain.com/",
+    "infogion_profile_url": "https://infogion.com/companies/wearebrain-com-17456471bb2e/"
+  },
+  {
+    "company_name": "Webisoft",
+    "country": "Canada",
+    "industries": [
+      "Manufacturing",
+      "Retail & E-commerce",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "AI development"
+    ],
+    "website_url": "https://webisoft.com/",
+    "infogion_profile_url": "https://infogion.com/companies/webisoft-com-f91344e64dd5/"
+  },
+  {
+    "company_name": "WebMagic",
+    "country": "United Kingdom",
+    "industries": [
+      "Ecommerce",
+      "Education technology",
+      "Healthcare",
+      "Healthcare technology",
+      "Logistics & Supply Chain",
+      "Logistics and 3PL",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "AI workflow automation"
+    ],
+    "website_url": "https://webmagic.agency/",
+    "infogion_profile_url": "https://infogion.com/companies/webmagic-agency-dec24844237e/"
+  },
+  {
     "company_name": "WEBSENSA",
     "country": "Poland",
     "industries": [
@@ -3836,6 +6377,19 @@
     ],
     "website_url": "https://websensa.com",
     "infogion_profile_url": "https://infogion.com/companies/websensa/"
+  },
+  {
+    "company_name": "WeBuild-AI",
+    "country": "United Kingdom",
+    "industries": [
+      "Energy & Utilities",
+      "Financial Services"
+    ],
+    "capabilities": [
+      "AI engineering"
+    ],
+    "website_url": "https://webuild-ai.com/",
+    "infogion_profile_url": "https://infogion.com/companies/webuild-ai-com-662c58c46cfa/"
   },
   {
     "company_name": "Webuters Technologies Pvt. Ltd.",
@@ -3867,6 +6421,28 @@
     ],
     "website_url": "https://whitecube.ai",
     "infogion_profile_url": "https://infogion.com/companies/whitecube-ai/"
+  },
+  {
+    "company_name": "Winder.AI",
+    "country": "United Kingdom",
+    "industries": [
+      "Aviation",
+      "Energy",
+      "Energy & Utilities",
+      "Finance",
+      "Financial Services",
+      "Insurance",
+      "Logistics & Supply Chain",
+      "Public sector",
+      "Technology",
+      "Technology & Software",
+      "Travel"
+    ],
+    "capabilities": [
+      "AI and LLM engineering"
+    ],
+    "website_url": "https://winder.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/winder-ai-2ce1f4fc8f98/"
   },
   {
     "company_name": "WiserBrand",
@@ -3903,6 +6479,20 @@
     ],
     "website_url": "https://wizardlabs.com",
     "infogion_profile_url": "https://infogion.com/companies/wizard-labs/"
+  },
+  {
+    "company_name": "Woodmark Consulting",
+    "country": "Germany",
+    "industries": [
+      "Energy & Utilities",
+      "Logistics & Supply Chain",
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Data and AI consulting"
+    ],
+    "website_url": "https://www.woodmark.de/en/",
+    "infogion_profile_url": "https://infogion.com/companies/woodmark-de-9bab1b0392cc/"
   },
   {
     "company_name": "Wronit Technocraft Pvt. Ltd",
@@ -3954,6 +6544,73 @@
     ],
     "website_url": "https://x2labs.ai",
     "infogion_profile_url": "https://infogion.com/companies/x2-labs/"
+  },
+  {
+    "company_name": "XenonStack",
+    "country": "United States",
+    "industries": [
+      "Energy & Utilities",
+      "Financial Services",
+      "Healthcare",
+      "Logistics & Supply Chain",
+      "Manufacturing",
+      "Technology & Software"
+    ],
+    "capabilities": [
+      "Enterprise agentic AI"
+    ],
+    "website_url": "https://www.xenonstack.com/",
+    "infogion_profile_url": "https://infogion.com/companies/xenonstack-com-fa8dd15503a1/"
+  },
+  {
+    "company_name": "XFactr AI",
+    "country": "India",
+    "industries": [
+      "Energy & Utilities",
+      "Financial Services",
+      "Manufacturing",
+      "Real Estate & Construction",
+      "Retail & E-commerce"
+    ],
+    "capabilities": [
+      "Enterprise AI engineering"
+    ],
+    "website_url": "https://xfactr.ai/",
+    "infogion_profile_url": "https://infogion.com/companies/xfactr-ai-0183fc5f423f/"
+  },
+  {
+    "company_name": "Xomnia",
+    "country": "Netherlands",
+    "industries": [
+      "Energy & Utilities",
+      "Finance",
+      "Financial Services",
+      "Insurance",
+      "Manufacturing",
+      "Public sector",
+      "Retail",
+      "Retail & E-commerce",
+      "Technology & Software",
+      "Telecommunications",
+      "Utilities"
+    ],
+    "capabilities": [
+      "Data and AI engineering"
+    ],
+    "website_url": "https://xomnia.com/",
+    "infogion_profile_url": "https://infogion.com/companies/xomnia-com-74fcc618008f/"
+  },
+  {
+    "company_name": "Yalantis",
+    "country": "Poland",
+    "industries": [
+      "Manufacturing"
+    ],
+    "capabilities": [
+      "Custom AI development"
+    ],
+    "website_url": "https://yalantis.com/",
+    "infogion_profile_url": "https://infogion.com/companies/yalantis-com-32a61c50593b/"
   },
   {
     "company_name": "YeasiTech",

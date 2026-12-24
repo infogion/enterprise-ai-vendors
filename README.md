@@ -2,7 +2,7 @@
 
 A curated dataset of enterprise AI development companies maintained by [Infogion](https://infogion.com/).
 
-**Companies included:** 240
+**Companies included:** 425
 
 ## Download the dataset
 
@@ -14,14 +14,20 @@ A curated dataset of enterprise AI development companies maintained by [Infogion
 | Capability | Companies |
 |---|---:|
 | AI Agents & Automation | 202 |
-| Generative AI | 195 |
+| Generative AI | 196 |
+| Custom AI development | 150 |
 | NLP & Conversational AI | 147 |
-| Custom AI development | 145 |
 | Machine Learning | 120 |
 | AI Consulting & Integration | 116 |
 | Computer Vision | 74 |
 | Data Engineering & Analytics | 58 |
-| AI agents | 1 |
+| AI engineering | 8 |
+| Agentic AI | 8 |
+| Applied ML | 8 |
+| AI development | 7 |
+| AI agent development | 5 |
+| Data and AI consulting | 5 |
+| ML engineering | 5 |
 
 ## Methodology
 
